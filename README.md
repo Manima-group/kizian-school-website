@@ -15,16 +15,18 @@ This is a demo: the enquiry and newsletter forms do not send anything yet.
 | `index.html` | The current demo page |
 | `images/` | Separate copies of the pictures built into the page |
 | `kiddo-source/v11/` | Source for the current Kiddo mascot and character animations |
+| `kiddo-source/v12/` | Source for the full-screen painted home screen, with the exact pictures the build uses |
 | `kiddo-source/` (the rest) | Scripts and styles from earlier design rounds, kept for reference |
-| `docs/` | Reports on the Kiddo mascot and the latest upgrade |
+| `docs/` | Reports on the Kiddo mascot and the V2 upgrade |
 
 ## Rebuild the page
 
 ```sh
 python3 kiddo-source/v11/build7.py
+python3 kiddo-source/v12/build8.py
 ```
 
-This applies the v11 source to `kiddo-source/v11/base/index-v10.html` and overwrites `index.html`. Any edit made directly to `index.html` is lost, so make changes in the source.
+The first script applies the v11 source to `kiddo-source/v11/base/index-v10.html`. The second adds the home screen and overwrites `index.html`. Any edit made directly to `index.html` is lost, so make changes in the source.
 
 `kiddo2.js` is `engine_head.js`, `scenes.js`, `engine_body.js` and `engine_ctl.js` joined in that order. The build reads only `kiddo2.js`, so after editing a part, join them again:
 

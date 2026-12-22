@@ -1,6 +1,6 @@
-"""v11: coordinated character engine, girl jump fix, collision-safe placement, lip sync to speech events. base/index-v10.html -> index.html at the repository root"""
+"""v11: coordinated character engine, girl jump fix, collision-safe placement, lip sync to speech events. base/index-v10.html -> kiddo-source/build/index-v11.html"""
 from pathlib import Path
-HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
+HERE=Path(__file__).resolve().parent;OUT=HERE.parent/'build/index-v11.html'
 s=(HERE/'base/index-v10.html').read_text(encoding='utf-8')
 def rep(a,b,n=1):
     global s
@@ -23,4 +23,4 @@ rep('data-pose="idle" data-expr="smile" data-mode="full" data-fx="hidden"','data
 # 4 css + extras
 i=s.rindex('</style>');s=s[:i]+(HERE/'theme11.css').read_text(encoding='utf-8')+s[i:]
 i=s.rindex('</body>');s=s[:i]+(HERE/'extra.js').read_text(encoding='utf-8')+s[i:]
-(ROOT/'index.html').write_text(s,encoding='utf-8');print(len(s))
+OUT.parent.mkdir(exist_ok=True);OUT.write_text(s,encoding='utf-8');print(len(s))

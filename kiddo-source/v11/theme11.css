@@ -1,0 +1,47 @@
+/* ===== v11: engine support ===== */
+html{scroll-padding-top:130px}
+/* lane above every row of class cards, so the girl can land on any card without covering another */
+#programs .prog-wrap{--lane:112px}
+#programs .prog-grid{padding-top:var(--lane);row-gap:var(--lane)}
+#programs .picker{top:0!important;left:0!important;width:64px;transition:none!important;will-change:transform;z-index:6}
+#programs .picker .pk-flip{transition:transform .18s}
+#programs .picker img{transform-origin:50% 100%}
+#programs .picker.landed img{animation:pkIdle 2.6s ease-in-out infinite}
+@keyframes pkIdle{50%{transform:translateY(-3px)}}
+#programs .picker .bubble{top:14%;left:calc(100% + 6px);white-space:nowrap}
+#programs .picker .bubble.left{left:auto;right:calc(100% + 6px)}
+#programs .picker .bubble.left::after{left:auto;right:-7px;border:8px solid transparent;border-left-color:#fff;border-right:0}
+.prog:focus-visible{outline:3px solid var(--leaf-600);outline-offset:4px}
+@media(max-width:700px){#programs .prog-wrap{--lane:94px}#programs .picker{width:52px}#programs .picker .bubble{font-size:.72rem;padding:.4rem .6rem}}
+/* mouth shapes for lip sync (rest + 6 visemes) */
+.kd .m.ee,.kd .m.mbp,.kd .m.fv,.kd .m.cons{opacity:0}
+.kd[data-expr=talk] .m.talk,.kd[data-expr=talk] .m.smile{animation:none!important}
+.kd[data-expr=talk] .m.smile{opacity:1}.kd[data-expr=talk] .m.talk{opacity:0}
+.kd:not([data-mouth=rest]) .m{opacity:0!important;transition:none}
+.kd[data-mouth=aa] .m.talk,.kd[data-mouth=oh] .m.oh,.kd[data-mouth=ee] .m.ee,.kd[data-mouth=mbp] .m.mbp,.kd[data-mouth=fv] .m.fv,.kd[data-mouth=cons] .m.cons{opacity:1!important}
+/* extra poses */
+.kd[data-pose=idle] .kd-all{animation:kdBreath 3.4s ease-in-out infinite}
+@keyframes kdBreath{50%{transform:translateY(-1.5px) scale(1.006,.994)}}
+.kd[data-pose=nod] .kd-head{animation:kdNod .6s ease-in-out 2}
+@keyframes kdNod{50%{transform:rotate(6deg) translateY(3px)}}
+.kd[data-pose=shake] .kd-head{animation:kdNo .5s ease-in-out 2}
+@keyframes kdNo{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+.kd[data-pose=jump] .kd-all{animation:kdJump .8s cubic-bezier(.3,0,.3,1)}
+@keyframes kdJump{0%{transform:none}15%{transform:scale(1.06,.9)}45%{transform:translateY(-46px) scale(.96,1.05)}75%{transform:translateY(0) scale(1.08,.9)}100%{transform:none}}
+.kd[data-pose=celebrate] .kd-all{animation:kdJump .8s cubic-bezier(.3,0,.3,1) infinite}
+.kd[data-pose=celebrate] .arm.l{transform:rotate(140deg)}.kd[data-pose=celebrate] .arm.r{transform:rotate(-140deg)}
+.kd[data-pose=look] .kd-head{transform:rotate(-6deg) translateX(-3px)}
+/* captions reveal without moving the bubble */
+.kd-say .txt .rest{visibility:hidden}
+.kd-say.dock{position:fixed!important;left:12px!important;top:auto!important;bottom:64px;max-width:min(420px,calc(100vw - 110px))}
+.kd-say.dock::after{display:none}
+.demo-note{display:inline-block;font-size:.78rem;font-weight:600;color:var(--leaf-700);background:var(--leaf-50);border:1px dashed var(--leaf-300);padding:.3rem .7rem;border-radius:999px;margin:.2rem 0 .8rem}
+.g-item:focus-visible{outline:3px solid var(--leaf-600);outline-offset:3px}
+.lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.lightbox .lb-prev{left:16px}.lightbox .lb-next{right:16px}
+html,body{overflow-x:clip}
+.kd-say.dock{pointer-events:none}.kd-say.dock button{pointer-events:auto}
+@media(max-width:700px){.p2 .bubble{left:auto;right:10%;}.actor .bubble{max-width:calc(100vw - 40px)}}
+.kd-say[data-tail=down]::after,.kd-say[data-tail=up]::after{left:var(--tail,22px)}
+.kd-say[data-tail=left]::after,.kd-say[data-tail=right]::after{top:var(--tail,18px)}
+@media(min-width:701px){.kd-say.dock{left:50%!important;transform:translateX(-50%);bottom:14px;max-width:520px}.kd-say.dock.on{transform:translateX(-50%)}}

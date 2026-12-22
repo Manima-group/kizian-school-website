@@ -1,0 +1,44 @@
+/* ===== v10: the reference's colour combination: cream, deep navy, sky/ocean blue, golden yellow ===== */
+:root{--cream:#f4efe7;--paper:#fffdf8;--card:#fbf8f1;--ink:#13294a;--muted:#5d6878;
+ --leaf-50:#eef3f9;--leaf-100:#e2ebf5;--leaf-200:#cfdeee;--leaf-300:#a8c6e4;--leaf-500:#5f97c9;--leaf-600:#2f6fae;--leaf-700:#1b4f84;--leaf-800:#123a62;
+ --sky:#d6e7f5;--sun:#f2b631;--gold:#f2b631;--gold-soft:#fbe7b5;--mint:#e3eef8;--blue:#d6e7f5;--butter:#fbefc8;--peach:#f9e0d4;
+ --deep:#13416e;--paper9:#fbf8f1;--bg9:#f2ece2;
+ --neu:12px 12px 28px rgba(150,128,96,.20),-10px -10px 26px rgba(255,255,255,.95);
+ --neu-sm:6px 6px 14px rgba(150,128,96,.18),-6px -6px 14px rgba(255,255,255,.95);
+ --neu-in:inset 4px 4px 10px rgba(150,128,96,.16),inset -4px -4px 10px rgba(255,255,255,.95);
+ --neu9:14px 14px 30px rgba(140,118,86,.18),-12px -12px 26px rgba(255,255,255,.95);
+ --neu9s:7px 7px 16px rgba(140,118,86,.17),-6px -6px 14px rgba(255,255,255,.95)}
+body{background:var(--bg9);color:var(--ink)}
+.greet b{color:var(--deep)!important}
+.rail a{color:#4a5a70}.rail a.on{background:var(--deep);box-shadow:0 10px 20px rgba(19,65,110,.35)}
+/* hero copy sits on the deep-blue sky, like the reference */
+.dh-eyebrow{color:#e9f1fa}
+.dh-copy h1,.dh-sub{color:#fff;text-shadow:0 2px 14px rgba(10,35,70,.35)}
+.dh-sub{color:#f6dc9a}
+.dh-copy p{color:#eef4fb;text-shadow:0 1px 8px rgba(10,35,70,.4)}
+.dh-btn{border-color:#fff;color:#fff;background:rgba(255,255,255,.12)}
+.dh-btn:hover{background:#fff;color:var(--deep)}
+.dh-btn.sm{background:#fff;color:var(--deep);border-color:#fff}
+.dh-script{color:var(--deep)}
+.sky{color:#fff}.sky b{text-shadow:0 2px 12px rgba(10,35,70,.35)}
+.sky b small{color:#f6cf4a}
+.sky em{background:rgba(255,255,255,.88);color:var(--deep)}
+.sky em svg{fill:var(--deep)}
+.up-h a,.pill-link,.pc-b em{color:var(--deep)}
+.pc-b i{background:#e2ebf5;color:var(--deep)}
+.quote-card::before{background:linear-gradient(100deg,rgba(14,48,92,.55),rgba(14,48,92,.15) 55%,transparent 75%)}
+.quote-card h3,.quote-card p{color:#fff;text-shadow:0 2px 10px rgba(10,35,70,.35)}
+.quote-card small{color:#f6dc9a}
+.map-card::before{background:linear-gradient(100deg,rgba(14,48,92,.55),rgba(14,48,92,.1) 60%,transparent)}
+.map-card h3,.map-card p{color:#fff;text-shadow:0 2px 10px rgba(10,35,70,.4)}
+.pl-btns button.main{background:var(--deep);box-shadow:0 8px 16px rgba(19,65,110,.35)}
+.pl-bar i{background:var(--deep)}
+.btn-green,.btn-pill,.btn.btn-green{background:var(--deep)!important;color:#fff!important}
+.stars,.star{color:#f2b631}
+.eyebrow{color:var(--leaf-600)}
+@media(max-width:640px){.quote-card::before,.map-card::before{background:linear-gradient(180deg,rgba(14,48,92,.6),rgba(14,48,92,.25) 60%,transparent)}}
+.sky{justify-content:flex-start;padding:104px 0 0 34px}
+.sky b,.sky span{text-shadow:0 2px 10px rgba(10,35,70,.55)}
+@media(max-width:640px){.sky{padding:70px 0 0 30px}}
+.dh-img::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(18,58,108,.45),rgba(18,58,108,.12) 45%,transparent 60%);pointer-events:none;z-index:1}
+@media(max-width:640px){.dh-img::before{background:linear-gradient(180deg,rgba(18,58,108,.7),rgba(18,58,108,.35) 50%,transparent 68%)}}

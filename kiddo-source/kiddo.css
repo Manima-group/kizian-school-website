@@ -1,0 +1,131 @@
+
+/* ============ KIDDO CHARACTER (layered rig: body, head, two arms, hands) ============ */
+.kd{--w:120px;position:absolute;width:var(--w);aspect-ratio:353/545;z-index:30;pointer-events:none;left:0;top:0}
+.kd-rig{position:absolute;inset:0;transform-origin:50% 100%;transition:transform .6s cubic-bezier(.3,1.3,.5,1),opacity .5s}
+.kd-svg{width:100%;height:100%;overflow:visible;display:block;filter:drop-shadow(0 12px 12px rgba(40,70,50,.2))}
+.kd-svg *{transform-box:view-box}
+.kd-all{transform-origin:176px 530px}
+.kd-head{transform-origin:165px 205px;transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+.kd .arm{transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+.kd .arm.l{transform-origin:117px 232px;transform:rotate(9deg)}
+.kd .arm.r{transform-origin:237px 232px;transform:rotate(-9deg)}
+.kd-book,.kd-think,.kd-bang,.peek-hands,.kd .m{opacity:0;transition:opacity .25s}
+.kd .m.smile{opacity:1}
+.kd .happy-eye{opacity:0}
+.kd .lid{transform:scaleY(0);transform-origin:center top;transform-box:fill-box;animation:kdBlink 4.4s infinite}
+@keyframes kdBlink{0%,93%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+
+/* --- expressions --- */
+.kd[data-expr=talk] .m.smile{opacity:0}
+.kd[data-expr=talk] .m.talk{animation:kdTalk .3s steps(1) infinite}
+@keyframes kdTalk{0%{opacity:1}50%{opacity:0}}
+.kd[data-expr=talk] .m.smile{animation:kdTalk2 .3s steps(1) infinite}
+@keyframes kdTalk2{0%{opacity:0}50%{opacity:1}}
+.kd[data-expr=laugh] .m.smile{opacity:0}.kd[data-expr=laugh] .m.laugh{opacity:1}
+.kd[data-expr=laugh] .lid,.kd[data-expr=happy] .lid{animation:none;transform:scaleY(1)}
+.kd[data-expr=laugh] .happy-eye,.kd[data-expr=happy] .happy-eye{opacity:1}
+.kd[data-expr=oh] .m.smile{opacity:0}.kd[data-expr=oh] .m.oh{opacity:1}
+.kd[data-expr=oh] .kd-bang{opacity:1}
+
+/* --- poses (genuine limb movement on the rig) --- */
+.kd[data-pose=wave] .arm.r{animation:kdWave 1s ease-in-out infinite}
+@keyframes kdWave{0%,100%{transform:rotate(-148deg)}50%{transform:rotate(-122deg)}}
+.kd[data-pose=wave] .kd-head{transform:rotate(-5deg)}
+.kd[data-pose=bye] .arm.r{animation:kdWave .8s ease-in-out infinite}
+.kd[data-pose=bye] .arm.l{transform:rotate(14deg)}
+.kd[data-pose=bye] .kd-all{transform:rotate(-3deg)}
+.kd[data-pose=pointR] .arm.r{transform:rotate(-92deg)}
+.kd[data-pose=pointR] .kd-head{transform:rotate(7deg)}
+.kd[data-pose=pointL] .arm.l{transform:rotate(92deg)}
+.kd[data-pose=pointL] .kd-head{transform:rotate(-7deg)}
+.kd[data-pose=pointUpR] .arm.r{transform:rotate(-135deg)}
+.kd[data-pose=pointUpL] .arm.l{transform:rotate(135deg)}
+.kd[data-pose=clap] .arm.l{animation:kdClapL .42s ease-in-out infinite}
+.kd[data-pose=clap] .arm.r{animation:kdClapR .42s ease-in-out infinite}
+@keyframes kdClapL{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(-8deg)}}
+@keyframes kdClapR{0%,100%{transform:rotate(24deg)}50%{transform:rotate(8deg)}}
+.kd[data-pose=think] .arm.r{transform:rotate(-200deg) translate(0,0)}
+.kd[data-pose=think] .arm.r{transform:rotate(152deg)}
+.kd[data-pose=think] .kd-head{transform:rotate(-8deg)}
+.kd[data-pose=think] .kd-think{opacity:1;animation:kdFloat 2s ease-in-out infinite}
+@keyframes kdFloat{50%{transform:translateY(-6px)}}
+.kd[data-pose=excited] .arm.l{animation:kdUpL .5s ease-in-out infinite alternate}
+.kd[data-pose=excited] .arm.r{animation:kdUpR .5s ease-in-out infinite alternate}
+@keyframes kdUpL{from{transform:rotate(150deg)}to{transform:rotate(130deg)}}
+@keyframes kdUpR{from{transform:rotate(-150deg)}to{transform:rotate(-130deg)}}
+.kd[data-pose=excited] .kd-all{animation:kdHop .5s ease-in-out infinite alternate}
+@keyframes kdHop{from{transform:translateY(0)}to{transform:translateY(-22px)}}
+.kd[data-pose=surprise] .arm.l{transform:rotate(58deg)}.kd[data-pose=surprise] .arm.r{transform:rotate(-58deg)}
+.kd[data-pose=surprise] .kd-head{transform:rotate(-4deg) translateY(-4px)}
+.kd[data-pose=laugh] .arm.l{transform:rotate(-16deg)}.kd[data-pose=laugh] .arm.r{transform:rotate(16deg)}
+.kd[data-pose=laugh] .kd-all{animation:kdShake .25s ease-in-out infinite alternate}
+@keyframes kdShake{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.kd[data-pose=tilt] .kd-head{transform:rotate(12deg)}
+.kd[data-pose=book] .kd-book{opacity:1}
+.kd[data-pose=book] .arm.l{transform:rotate(-20deg)}.kd[data-pose=book] .arm.r{transform:rotate(20deg)}
+.kd[data-pose=book] .kd-head{transform:rotate(6deg) translateY(3px)}
+.kd[data-pose=dance] .kd-all{animation:kdSway .5s ease-in-out infinite alternate}
+.kd[data-pose=dance] .arm.l{animation:kdDanceL .5s ease-in-out infinite alternate}
+.kd[data-pose=dance] .arm.r{animation:kdDanceR .5s ease-in-out infinite alternate}
+@keyframes kdSway{from{transform:rotate(-5deg) translateY(0)}to{transform:rotate(5deg) translateY(-8px)}}
+@keyframes kdDanceL{from{transform:rotate(140deg)}to{transform:rotate(30deg)}}
+@keyframes kdDanceR{from{transform:rotate(-30deg)}to{transform:rotate(-140deg)}}
+.kd[data-pose=walk] .kd-all{animation:kdStep .34s ease-in-out infinite alternate}
+.kd[data-pose=walk] .arm.l{animation:kdSwingA .34s ease-in-out infinite alternate}
+.kd[data-pose=walk] .arm.r{animation:kdSwingB .34s ease-in-out infinite alternate}
+@keyframes kdStep{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-9px) rotate(3deg)}}
+@keyframes kdSwingA{from{transform:rotate(30deg)}to{transform:rotate(-18deg)}}
+@keyframes kdSwingB{from{transform:rotate(18deg)}to{transform:rotate(-30deg)}}
+.kd[data-pose=run] .kd-all{animation:kdStep .2s ease-in-out infinite alternate}
+.kd[data-pose=run] .arm.l{animation:kdSwingA .2s ease-in-out infinite alternate}
+.kd[data-pose=run] .arm.r{animation:kdSwingB .2s ease-in-out infinite alternate}
+.kd[data-pose=run] .kd-rig{transform:rotate(6deg)}
+.kd.face-left .kd-svg{transform:scaleX(-1)}
+
+/* --- appearance modes --- */
+/* head + hands only (peeking over / around an edge) */
+.kd[data-mode=peek] .kd-body,.kd[data-mode=peek] .arm,.kd[data-mode=peek] .kd-book{display:none}
+.kd[data-mode=peek] .peek-hands{opacity:1}
+/* perched on a ledge: legs hidden behind the section edge */
+.kd[data-mode=perch] .kd-svg{clip-path:inset(0 -60% 36% -60%)}
+/* hanging upside down from the top of a container */
+.kd[data-mode=hang] .kd-rig{transform:rotate(180deg)}
+.kd[data-mode=hang] .arm.l{transform:rotate(160deg)}.kd[data-mode=hang] .arm.r{transform:rotate(-160deg)}
+.kd[data-mode=hang] .kd-all{animation:kdSwing 2.4s ease-in-out infinite;transform-origin:176px 520px}
+@keyframes kdSwing{50%{transform:rotate(6deg)}}
+
+/* enter / exit transitions (applied on .kd-rig via data-fx) */
+.kd[data-fx=hidden] .kd-rig{opacity:0}
+.kd[data-fx=fromBottom] .kd-rig{transform:translateY(110%)}
+.kd[data-fx=fromTop] .kd-rig{transform:translateY(-120%) rotate(180deg)}
+.kd[data-fx=fromLeft] .kd-rig{transform:translateX(-140%)}
+.kd[data-fx=fromRight] .kd-rig{transform:translateX(140%)}
+.kd[data-fx=peekL] .kd-rig{transform:rotate(55deg) translateX(-30%)}
+.kd[data-fx=peekR] .kd-rig{transform:rotate(-55deg) translateX(30%)}
+.kd[data-fx=popIn] .kd-rig{transform:scale(.2);opacity:0}
+
+/* ============ Speech bubble ============ */
+.kd-say{position:absolute;z-index:31;max-width:260px;background:#fff;color:#1f2a22;font-family:'Figtree',sans-serif;font-size:.92rem;font-weight:600;line-height:1.4;padding:.7rem 2rem .7rem .95rem;border-radius:18px;box-shadow:0 14px 32px -14px rgba(31,60,40,.45);border:1.5px solid #e4eed8;opacity:0;transform:translateY(8px) scale(.92);transition:opacity .35s,transform .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
+.kd-say.on{opacity:1;transform:none;pointer-events:auto}
+.kd-say::after{content:"";position:absolute;width:14px;height:14px;background:#fff;border-left:1.5px solid #e4eed8;border-bottom:1.5px solid #e4eed8;transform:rotate(45deg)}
+.kd-say[data-tail=left]::after{left:-8px;top:18px}
+.kd-say[data-tail=right]::after{right:-8px;top:18px;transform:rotate(225deg)}
+.kd-say[data-tail=down]::after{left:22px;bottom:-8px;transform:rotate(-45deg)}
+.kd-say[data-tail=up]::after{left:22px;top:-8px;transform:rotate(135deg)}
+.kd-say button{position:absolute;top:4px;right:6px;width:24px;height:24px;border:0;border-radius:50%;background:transparent;color:#5d6a60;font-size:1rem;line-height:1;cursor:pointer}
+.kd-say button:hover,.kd-say button:focus-visible{background:#eef4e2;outline:none}
+.kd-say .who{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#5f9170;font-weight:800;margin-bottom:.15rem}
+
+/* ============ Mascot controls ============ */
+.kd-controls{position:fixed;left:14px;bottom:14px;z-index:85;display:flex;gap:.4rem}
+.kd-controls button{display:flex;align-items:center;gap:.35rem;border:1.5px solid #dfe6d4;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);color:#355a43;font:600 .78rem 'Figtree',sans-serif;padding:.45rem .8rem;border-radius:999px;cursor:pointer;box-shadow:0 8px 20px -12px rgba(0,0,0,.3)}
+.kd-controls button[aria-pressed=true]{background:#467456;color:#fff;border-color:#467456}
+.kd-paused .kd *,.kd-paused .kd{animation-play-state:paused!important}
+.kd-paused .kd-rig{transition:none}
+
+/* supporting kids react */
+.kid-react{animation:kidJump .5s ease 3}
+@keyframes kidJump{50%{transform:translateY(-22px) rotate(-6deg)}}
+
+@media(max-width:700px){.kd-say.dock{position:fixed;left:12px!important;top:auto!important;bottom:64px;max-width:calc(100vw - 100px)}.kd-say.dock::after{display:none}.kd{--w:78px}.kd-say{max-width:200px;font-size:.8rem;padding:.55rem 1.8rem .55rem .75rem}.kd-controls button span{display:none}}
+@media(prefers-reduced-motion:reduce){.kd *,.kd{animation:none!important}.kd-rig,.kd-say{transition:opacity .2s!important}}

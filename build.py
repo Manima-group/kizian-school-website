@@ -115,6 +115,9 @@ def build():
         (DIST / page["url"]).write_text(html, encoding="utf-8")
 
     (DIST / ".nojekyll").touch()
+    host = urlsplit(site_url).hostname or ""
+    if host and not host.endswith(".github.io"):
+        (DIST / "CNAME").write_text(host + "\n")  # tells GitHub Pages which domain to answer on
     robots = "User-agent: *\nAllow: /\n"
     if site_url:
         urls = "".join(f"<url><loc>{site_url}/{'' if p['url'] == 'index.html' else p['url']}</loc></url>" for p in pages if not p.get("hidden"))

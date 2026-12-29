@@ -57,7 +57,11 @@ header.scrolled{box-shadow:0 10px 30px -20px rgba(20,36,58,.45)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
 .chip{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.95);color:var(--ink);font-weight:700;font-size:.86rem;padding:.5rem .9rem;border-radius:999px;box-shadow:0 8px 18px -10px rgba(6,24,50,.6)}
-.chip .st{color:var(--gold)}
+/* five rating stars, filled to the school's rating (4.6 of 5 = 92%) */
+.stars{position:relative;flex:none;width:95px;height:19px}
+.stars svg{position:absolute;inset:0;width:95px;height:19px}
+.stars .off{fill:#d5dbe4}
+.stars .on{fill:#f5a800;clip-path:inset(0 calc(100% - var(--r) * 20%) 0 0)}
 .adm{background:#fff;color:var(--text);border-radius:24px;padding:26px;box-shadow:0 30px 60px -28px rgba(6,24,50,.6)}
 .adm .tag{display:inline-block;background:var(--gold-l);color:#8a5d08;font-weight:700;font-size:.78rem;padding:.25rem .7rem;border-radius:999px}
 .adm h3{font-size:1.6rem;margin:.7rem 0 .3rem}

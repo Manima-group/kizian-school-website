@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed for the test copy Cloudflare builds for each pull request
+  "previews": {}
 }

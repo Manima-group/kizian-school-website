@@ -642,6 +642,14 @@ footer .brand small{color:#aebfd4}
 .btn-wa{background:#25D366;color:#fff;display:inline-flex;align-items:center;gap:.55rem;box-shadow:0 14px 28px -14px rgba(37,211,102,.7)}
 .btn-wa:hover{background:#1ebe5b}
 .wa-note{display:inline-flex;align-items:center;gap:.45rem;background:#e7f9ee!important;color:#146c3a!important}
+
+/* gallery party: confetti blast + balloons fly up when the section arrives */
+.pg-deco .balloon.fly{animation:blUp 3.2s cubic-bezier(.45,.05,.55,.95) forwards}
+@keyframes blUp{0%{transform:translateY(0) rotate(0)}20%{transform:translateY(-30px) rotate(-6deg)}100%{transform:translateY(-900px) rotate(8deg);opacity:0}}
+.pg-deco .balloon.back{animation:blBack 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes blBack{from{transform:translateY(160px);opacity:0}to{transform:none;opacity:1}}
+.party-bal{position:absolute;bottom:-140px;width:52px;height:auto;z-index:2;pointer-events:none;filter:drop-shadow(0 10px 12px rgba(6,24,50,.18))}
+.pg-confetti b{position:absolute;display:block}
 </style>
 </head>
 <body>
@@ -913,6 +921,24 @@ if(lite||!('IntersectionObserver' in window))targets.forEach(t=>t.classList.add(
 else{const ho=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('h-in');ho.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});targets.forEach(t=>ho.observe(t))}
 // magnetic buttons on desktop
 if(fine&&!lite)document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.18}px ${(e.clientY-r.top-r.height/2)*.25}px`});b.addEventListener('pointerleave',()=>{b.style.translate=''})});
+})();
+// gallery party: when the gallery arrives, confetti blasts from both sides and the balloons fly up (again on each new visit, 10 s apart)
+(()=>{const sec=document.getElementById('gallery'),conf=document.getElementById('pgConf');if(!sec||!conf||!conf.animate)return;
+const lite=document.documentElement.classList.contains('lite'),C=['#e76f51','#f2b631','#2f8a55','#4f93cf','#e9776a','#8b6fd1','#ff8fb1'];
+const BAL=c=>`<svg class="party-bal" viewBox="0 0 60 120" aria-hidden="true"><path d="M30 76 C30 90 24 98 32 120" stroke="#b8a888" stroke-width="1.5" fill="none"/><ellipse cx="30" cy="36" rx="25" ry="31" fill="${c}"/><ellipse cx="21" cy="24" rx="6" ry="10" fill="#fff" opacity=".45"/><path d="M26 66 L34 66 L30 74Z" fill="${c}"/></svg>`;
+let last=-1e9;
+const blast=()=>{const W=innerWidth,H=innerHeight,n=lite?30:110;
+ [[0,1],[W,-1]].forEach(([x0,dir])=>{for(let k=0;k<n/2;k++){const b=document.createElement('b'),sz=6+Math.random()*7,round=Math.random()<.3;
+  b.style.cssText=`left:${x0}px;top:${H*.62}px;width:${sz}px;height:${round?sz:sz*1.6}px;background:${C[k%C.length]};border-radius:${round?'50%':'2px'}`;conf.appendChild(b);
+  const vx=dir*(W*(.15+Math.random()*.45)),up=H*(.35+Math.random()*.4),fall=H*(.25+Math.random()*.5),sway=(Math.random()-.5)*80,rot=Math.random()*900-450,d=1800+Math.random()*1400;
+  b.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${vx*.7}px,${-up}px) rotate(${rot*.4}deg)`,opacity:1,offset:.35},{transform:`translate(${vx+sway}px,${-up+fall*.6}px) rotate(${rot*.8}deg)`,opacity:1,offset:.75},{transform:`translate(${vx+sway*1.6}px,${-up+fall}px) rotate(${rot}deg)`,opacity:0}],{duration:d,delay:Math.random()*250,easing:'cubic-bezier(.15,.7,.35,1)'}).onfinish=()=>b.remove()}});
+ // the side balloons let go and fly up, a fresh bunch rises across the section, then the side balloons float back
+ const side=[...sec.querySelectorAll('.pg-deco .balloon')];side.forEach((s,i)=>{s.classList.remove('back');s.style.animationDelay=(i*.18)+'s';s.classList.add('fly')});
+ const deco=sec.querySelector('.pg-deco'),m=lite?3:7;
+ for(let k=0;k<m;k++){deco.insertAdjacentHTML('beforeend',BAL(C[(k*3)%C.length]));const bl=deco.lastElementChild;bl.style.left=(6+k*(88/Math.max(1,m-1)))+'%';bl.style.width=(40+Math.random()*22)+'px';
+  bl.animate([{transform:'translateY(0) rotate(-5deg)'},{transform:`translateY(-${420+Math.random()*260}px) translateX(${(Math.random()-.5)*60}px) rotate(6deg)`,offset:.6},{transform:`translateY(-${900+Math.random()*200}px) rotate(-4deg)`,opacity:0}],{duration:4200+Math.random()*1600,delay:200+k*160,easing:'cubic-bezier(.4,.1,.6,1)'}).onfinish=()=>bl.remove()}
+ setTimeout(()=>side.forEach(s=>{s.classList.remove('fly');s.style.animationDelay='';s.classList.add('back')}),4200)};
+new IntersectionObserver(es=>{const e=es[0];if(e.isIntersecting){const t=performance.now();if(t-last>10000){last=t;blast()}}},{threshold:.18}).observe(sec);
 })();
 // demo form: says clearly that nothing was sent
 const f=document.getElementById('enq');f.onsubmit=e=>{e.preventDefault();const bad=[...f.querySelectorAll('[required]')].filter(x=>!x.value.trim());f.querySelectorAll('[required]').forEach(x=>x.style.borderColor=bad.includes(x)?'#e9776a':'');

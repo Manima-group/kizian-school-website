@@ -64,3 +64,12 @@
 @media(max-width:600px){.ctable th,.ctable td{padding:12px 10px;font-size:.88rem}}
 .g-min{flex:none;align-self:flex-start;border-radius:50%;border:0;background:var(--cream);color:var(--muted);cursor:pointer}
 @media(min-width:601px){.g-min{width:30px;height:30px}}
+
+/* maker's credit, the last line of the home page */
+footer .credit{display:flex;flex-direction:column;align-items:center;gap:.7rem;width:max-content;margin:30px auto 0;padding:.4rem 1rem;font-size:.88rem;color:#aebfd4}
+.credit img{width:120px;height:auto;transition:transform .25s}
+.credit:hover img{transform:scale(1.05)}
+/* keep the credit clear of Kiddo's caption bar: to the right of it on computers, above it on smaller screens */
+@media(min-width:1001px){footer .credit{margin:26px 0 0 auto;padding-right:0}}
+@media(max-width:1000px){footer:has(.credit){padding-bottom:180px}}
+@media(max-width:600px){footer:has(.credit){padding-bottom:72px}}

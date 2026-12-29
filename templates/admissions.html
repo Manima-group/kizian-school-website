@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="adm-steps"><div class="wrap">
+{% include 'partials/steps.html' %}
+ <div class="finder reveal">
+  <div><span class="eyebrow">Class finder</span><h2>Which class fits my child?</h2><p>Enter your child's date of birth to see the class for their age today. Our team will confirm the right class when you visit.</p></div>
+  <form id="finder" data-classes='{{ finder|tojson }}'>
+   <label for="dob">Child's date of birth</label>
+   <input id="dob" type="date" required>
+   <button class="btn btn-gold" type="submit">Find the class</button>
+   <div id="finderOut" role="status"></div>
+  </form>
+ </div>
+</div></section>
+<section class="faq"><div class="wrap">
+ <div class="sec-head reveal"><span class="eyebrow">Good to know</span><h2>Questions parents ask</h2></div>
+ <div class="faq-list reveal">
+ {% for q in faq %}<details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+ {% endfor %}</div>
+</div></section>
+<section class="visit" id="visit"><div class="wrap">
+{% include 'partials/enquiry.html' %}
+</div></section>
+{% endblock %}
+{% block scripts %}<script src="assets/js/finder.js?v={{ version }}" defer></script>{% endblock %}

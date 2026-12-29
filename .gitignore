@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
-kiddo-source/build/
+.venv/
+dist/
+.firebase/

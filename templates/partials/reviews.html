@@ -1,0 +1,4 @@
+<section class="reviews" id="reviews"><div class="wrap">
+ <div class="rev-top reveal"><div><span class="eyebrow">Parent reviews</span><h2>What parents say</h2></div><div class="score"><b>4.6</b><div><span class="st">★★★★★</span><small>Rated on Google &amp; JustDial</small></div></div></div>
+ <div class="rev-grid">{% for r in reviews %}<figure class="rev reveal"><div class="st" aria-label="5 stars">★★★★★</div><blockquote><p>"{{ r.text }}"</p></blockquote><figcaption class="who"><i style="background:{{ r.color }}">{{ r.name[0] }}</i><div>{{ r.name }}<small>Google review</small></div></figcaption></figure>{% endfor %}</div>
+</div></section>

@@ -1,0 +1,8 @@
+[
+ {"q": "What age can my child start?", "a": "Play School is for children aged 2 to 3 years. Nursery is for 3 to 4, Junior KG for 4 to 5 and Senior KG for 5 to 6. Grade 1 starts from 6 years and Grade 2 from 7."},
+ {"q": "What are the class timings?", "a": "All classes start at 9:00 AM. Play School ends at 12:00 PM, Nursery at 12:30 PM and Junior KG at 2:00 PM. Senior KG, Grade 1 and Grade 2 end at 3:00 PM."},
+ {"q": "When can I visit the campus?", "a": "The school is open Monday to Saturday, 9:00 AM to 6:00 PM. Call {phone1} or send an enquiry first, so that someone is free to show you around."},
+ {"q": "How do you keep children safe?", "a": "The campus is secured with CCTV, has child-safe infrastructure and follows strict pick-up protocols."},
+ {"q": "What are the fees?", "a": "Please call {phone1} or {phone2}, or ask when you visit. Our team will share the details for your child's class."},
+ {"q": "Where is the school?", "a": "Opposite SBI Bank, Sanjay Nagar, Malkajgiri, Secunderabad 500047. The Contact page has a map and directions."}
+]

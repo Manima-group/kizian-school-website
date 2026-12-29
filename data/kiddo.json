@@ -1,0 +1,349 @@
+{
+ "index": [
+  {
+   "at": "#home .hero-grid",
+   "title": "Welcome",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hi! I'm Kiddo, your Kidzian friend. Welcome to Kidzian Malkajgiri, the pre-school that makes a big difference.",
+   "say_wide": "Admissions for {session} are open!"
+  },
+  {
+   "at": ".adm-wrap",
+   "ring": ".adm",
+   "title": "Admissions",
+   "pose": "cheer",
+   "move": "jump",
+   "say": "Admissions are open for {session}, from Play School to Grade 2. Tap Enquire Now or call {phone1}.",
+   "phone_only": true
+  },
+  {
+   "at": ".stats",
+   "ring": ".stats .wrap",
+   "title": "Kidzian in numbers",
+   "pose": "surprised",
+   "move": "pop",
+   "say": "Wow! 15+ years, 2,000+ children and a 4.6 rating from parents!"
+  },
+  {
+   "at": "#about",
+   "title": "About us",
+   "pose": "gentle",
+   "move": "slide",
+   "say": "This is our Kidzian family: a home-like, safe place where we play to learn."
+  },
+  {
+   "at": "#programs .sec-head",
+   "title": "Programs",
+   "pose": "excited",
+   "move": "jump",
+   "say": "We have 6 classes, from Play School (2–3 yrs) to Grade 2. Let me show you!"
+  },
+  {
+   "at": ".prog[data-i=\"0\"]",
+   "ring": ".prog[data-i=\"0\"]",
+   "title": "Programs",
+   "pose": "calm",
+   "move": "wiggle",
+   "say": "Play School and Nursery are mornings only, 9 AM to 12 or 12:30. Tap any class and my friend jumps to it!"
+  },
+  {
+   "at": ".prog[data-i=\"3\"]",
+   "ring": ".prog[data-i=\"3\"]",
+   "title": "Programs",
+   "pose": "idea",
+   "move": "pop",
+   "say": "Junior KG runs 9 AM to 2 PM. Senior KG, Grade 1 and Grade 2 run 9 AM to 3 PM."
+  },
+  {
+   "at": "#why .sec-head",
+   "title": "Why Kidzian",
+   "pose": "think",
+   "move": "lean",
+   "say": "Hmm… why do parents love us? Let me think!"
+  },
+  {
+   "at": ".why-grid",
+   "title": "Why Kidzian",
+   "pose": "thumbs",
+   "move": "bounce",
+   "say": "Certified teachers, a CCTV-secured campus, joyful learning and personal attention. Thumbs up!"
+  },
+  {
+   "at": "#approach",
+   "title": "Our approach",
+   "pose": "tender",
+   "move": "nod",
+   "say": "Small groups mean every child is seen and heard, through free and structured play."
+  },
+  {
+   "at": "#founder",
+   "title": "Our founder",
+   "pose": "loveeyes",
+   "move": "slide",
+   "say": "This is Mrs. Radha Reddy, our Founder & Director. She cares for every one of us like a mother 💛",
+   "hearts": true
+  },
+  {
+   "at": "#reviews",
+   "title": "Parent reviews",
+   "pose": "laugh",
+   "move": "wiggle",
+   "say": "Parents rate us 4.6 on Google and JustDial. Here's what they say!"
+  },
+  {
+   "at": "#gallery",
+   "title": "Gallery",
+   "pose": "side",
+   "move": "lean",
+   "say": "Click! 📸 These are real moments from Kidzian. Tap any photo or video to see it bigger.",
+   "camera": true
+  },
+  {
+   "at": ".steps",
+   "ring": ".steps",
+   "title": "Admissions",
+   "pose": "wink2",
+   "move": "jump",
+   "say": "Joining is easy: enquire, visit the campus, then begin the journey."
+  },
+  {
+   "at": ".visit-grid",
+   "ring": ".form",
+   "title": "Visit us",
+   "pose": "shy",
+   "move": "nod",
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM."
+  },
+  {
+   "at": ".map",
+   "ring": ".map",
+   "title": "Find us",
+   "pose": "grin",
+   "move": "pop",
+   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite SBI Bank, Sanjay Nagar, Malkajgiri.",
+   "map": true
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "about": [
+  {
+   "at": ".page-head",
+   "title": "About us",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hi, I'm Kiddo! Come and meet our Kidzian family."
+  },
+  {
+   "at": "#about",
+   "title": "About us",
+   "pose": "gentle",
+   "move": "slide",
+   "say": "This is our Kidzian family: a home-like, safe place where we play to learn."
+  },
+  {
+   "at": "#approach",
+   "title": "Our approach",
+   "pose": "tender",
+   "move": "nod",
+   "say": "Small groups mean every child is seen and heard, through free and structured play."
+  },
+  {
+   "at": "#founder",
+   "title": "Our founder",
+   "pose": "loveeyes",
+   "move": "slide",
+   "say": "This is Mrs. Radha Reddy, our Founder & Director. She cares for every one of us like a mother 💛",
+   "hearts": true
+  },
+  {
+   "at": ".why-grid",
+   "title": "Why Kidzian",
+   "pose": "thumbs",
+   "move": "bounce",
+   "say": "Certified teachers, a CCTV-secured campus, joyful learning and personal attention. Thumbs up!"
+  },
+  {
+   "at": "#milestone",
+   "title": "Our proudest number",
+   "pose": "surprised",
+   "move": "pop",
+   "say": "Wow! More than 2,000 children have learned here!"
+  },
+  {
+   "at": "#reviews",
+   "title": "Parent reviews",
+   "pose": "laugh",
+   "move": "wiggle",
+   "say": "Parents rate us 4.6 on Google and JustDial. Here's what they say!"
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "programs": [
+  {
+   "at": ".page-head",
+   "title": "Programs",
+   "pose": "excited",
+   "move": "jump",
+   "say": "We have 6 classes, from Play School to Grade 2. Let me show you!"
+  },
+  {
+   "at": ".compare",
+   "title": "All classes",
+   "pose": "think",
+   "move": "lean",
+   "say": "Not sure which class? Find your child's age in this list."
+  },
+  {
+   "at": "#play-school",
+   "title": "Play School",
+   "pose": "calm",
+   "move": "wiggle",
+   "say": "The little ones, 2 to 3 years, stay from 9 AM to 12 noon."
+  },
+  {
+   "at": "#nursery",
+   "title": "Nursery",
+   "pose": "gentle",
+   "move": "slide",
+   "say": "Art, music and stories! Nursery is for 3 to 4 years, 9 AM to 12:30 PM."
+  },
+  {
+   "at": "#junior-kg",
+   "title": "Junior KG",
+   "pose": "idea",
+   "move": "pop",
+   "say": "In Junior KG we start reading, writing and numbers, 9 AM to 2 PM."
+  },
+  {
+   "at": "#senior-kg",
+   "title": "Senior KG",
+   "pose": "thumbs",
+   "move": "bounce",
+   "say": "Senior KG gets us ready for big school, 9 AM to 3 PM."
+  },
+  {
+   "at": "#grade-1",
+   "title": "Grade 1",
+   "pose": "surprised",
+   "move": "pop",
+   "say": "Grade 1 already? Children from 6 years learn here, 9 AM to 3 PM."
+  },
+  {
+   "at": "#grade-2",
+   "title": "Grade 2",
+   "pose": "wink2",
+   "move": "jump",
+   "say": "And Grade 2 is for children from 7 years, 9 AM to 3 PM."
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "gallery": [
+  {
+   "at": ".page-head",
+   "title": "Gallery",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Come and see what we get up to at Kidzian!"
+  },
+  {
+   "at": "#gallery",
+   "title": "Gallery",
+   "pose": "side",
+   "move": "lean",
+   "say": "Click! 📸 These are real moments from Kidzian. Tap any photo or video to see it bigger.",
+   "camera": true
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "admissions": [
+  {
+   "at": ".page-head",
+   "title": "Admissions",
+   "pose": "cheer",
+   "move": "jump",
+   "say": "Admissions are open for {session}, from Play School to Grade 2!"
+  },
+  {
+   "at": ".steps",
+   "title": "How to join",
+   "pose": "wink2",
+   "move": "jump",
+   "say": "Joining is easy: enquire, visit the campus, then begin the journey.",
+   "ring": ".steps"
+  },
+  {
+   "at": ".finder",
+   "title": "Find the class",
+   "pose": "idea",
+   "move": "pop",
+   "say": "Tell me your child's date of birth and I'll find the class.",
+   "ring": ".finder"
+  },
+  {
+   "at": ".faq",
+   "title": "Questions",
+   "pose": "think",
+   "move": "lean",
+   "say": "Parents often ask these. Tap one to see the answer."
+  },
+  {
+   "at": ".visit-grid",
+   "title": "Visit us",
+   "pose": "shy",
+   "move": "nod",
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM.",
+   "ring": ".form"
+  }
+ ],
+ "contact": [
+  {
+   "at": ".page-head",
+   "title": "Contact",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hello! We'd love to hear from you."
+  },
+  {
+   "at": ".visit-grid",
+   "title": "Visit us",
+   "pose": "shy",
+   "move": "nod",
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM.",
+   "ring": ".form"
+  },
+  {
+   "at": ".map",
+   "ring": ".map",
+   "title": "Find us",
+   "pose": "grin",
+   "move": "pop",
+   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite SBI Bank, Sanjay Nagar, Malkajgiri.",
+   "map": true
+  }
+ ]
+}

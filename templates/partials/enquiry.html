@@ -1,0 +1,22 @@
+ <div class="visit-grid">
+  <div class="info reveal">
+   <h3>We'd love to show you around</h3>
+   <div class="row"><i>{{ icon.pin }}</i><div><b>Address</b>{{ full_address }}</div></div>
+   <div class="row"><i>{{ icon.phone }}</i><div><b>Phone</b>{% for p in school.phones %}<a href="tel:{{ p.dial }}">{{ p.label }}</a>{% endfor %}</div></div>
+   <div class="row"><i>{{ icon.cal }}</i><div><b>Hours</b>{{ school.hours.long }}</div></div>
+   <div class="row"><i>{{ icon.star }}</i><div><b>Rated {{ school.rating }} / 5</b>on Google and JustDial</div></div>
+  </div>
+  <form class="form reveal" id="enq" novalidate data-whatsapp="{{ school.whatsapp }}">
+   <h3>Book a school visit</h3>
+   <span class="demo wa-note"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M17.3 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>Your enquiry opens in WhatsApp, ready to send to the school</span>
+   <div class="fgrid">
+    <label>Parent's name<input name="parent" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+    <label>Child's name<input name="child"></label>
+    <label>Program<select name="program" required><option value="">Select program</option>{% for p in programs %}<option data-id="{{ p.id }}">{{ p.name }} ({{ p.short_ages }})</option>{% endfor %}</select></label>
+    <label class="full">Message (optional)<textarea name="msg" rows="3"></textarea></label>
+   </div>
+   <button class="btn btn-wa" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 12.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>Send enquiry on WhatsApp</button>
+   <p class="form-err" id="enqErr" role="alert"></p>
+  </form>
+ </div>

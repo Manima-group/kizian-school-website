@@ -1,0 +1,24 @@
+<section class="hero" id="home">
+ {% include 'partials/hero-art.svg' %}
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Pre-school in Malkajgiri, Secunderabad</span>
+   <h1>A joyful first school for your <em>little one</em></h1>
+   <p class="lead">A safe, home-like pre-school where children learn, explore and grow through love, play and creativity, from Play School to Grade 2.</p>
+   <div class="hero-cta"><a href="#visit" class="btn btn-gold">Book a Campus Visit {{ icon.arrow }}</a><a href="#programs" class="btn btn-line">Explore Programs</a></div>
+   <div class="chips"><span class="chip"><span class="st">★</span> 4.6 on Google &amp; JustDial</span><span class="chip">15+ years of joyful learning</span><span class="chip">2,000+ children nurtured</span></div>
+  </div>
+  <div class="adm-wrap"><div class="hero-boy" role="img" aria-label="Kiddo waving hello"><img class="hb-arm" src="assets/img/kiddo/hero-arm.webp" alt="" width="524" height="640"><img class="hb-body" src="assets/img/kiddo/hero-body.webp" alt="" width="524" height="640"></div><span class="hero-hi">Hi there! 👋</span><aside class="adm" aria-label="Admissions">
+   <span class="tag">Admissions open</span>
+   <h3>{{ school.session }} Session</h3>
+   <p>Play School, Nursery, Junior KG, Senior KG, Grade 1 and Grade 2.</p>
+   <ul>
+    <li>{{ icon.cal }}<span>{{ school.hours.long }}</span></li>
+    <li>{{ icon.pin }}<span>{{ school.address.street }}, {{ school.address.city }} {{ school.address.pin }}</span></li>
+   </ul>
+   <a href="#visit" class="btn btn-navy">Enquire Now</a>
+   <a href="tel:{{ school.phones[0].dial }}" class="phone">or call {{ school.phones[0].label }}</a>
+  </aside></div>
+ </div>
+ <div class="hero-kids" aria-hidden="true"><div class="bub lets">{% for c in "Let's go to Kidzian!" %}<span style="animation-delay:{{ '%.2f'|format(loop.index0 * 0.06) }}s">{{ c if c != ' ' else '&nbsp;'|safe }}</span>{% endfor %} 🎒</div><div class="trio-wrap"><img class="trio k0" data-anim="assets/img/trio-animated.webp" src="assets/img/trio.webp" alt="" width="620" height="274"><img class="trio k1" data-anim="assets/img/trio-animated.webp" src="assets/img/trio.webp" alt="" width="620" height="274"><img class="trio k2" data-anim="assets/img/trio-animated.webp" src="assets/img/trio.webp" alt="" width="620" height="274"></div></div>
+</section>

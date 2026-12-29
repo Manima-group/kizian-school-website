@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manima-group.github.io/kizian-school-website/sitemap.xml

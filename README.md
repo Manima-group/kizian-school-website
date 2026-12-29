@@ -9,7 +9,7 @@ pip install -r requirements.txt
 python build.py --serve
 ```
 
-Then open http://localhost:8000. The finished website is written to `dist/`. Upload that folder to publish it.
+Then open http://localhost:8000. The finished website is written to `dist/`.
 
 ## Change something
 
@@ -29,7 +29,14 @@ Run `python build.py` after every change. A few sentences also mention ages and 
 
 **Add a photo:** put the full photo in `static/gallery/` and a small copy (about 420 px wide) in `static/img/gallery/`, then add an entry to `data/gallery.json`. Publish only photos the parents have agreed to. This repository is public, so never add a photo that shows pupils' names.
 
-**Set the domain:** put it in `site_url` in `data/school.json`, for example `https://www.example.com`. The build then adds the sitemap, page addresses for Google and the preview picture for shared links.
+## Hosting on Cloudflare
+
+The website runs on Cloudflare at https://kidzianmalkajgiri.in. `wrangler.jsonc` holds the settings. When this repository is connected to Cloudflare, every change merged into `main` is built and published by itself.
+
+- Build command: `pip install -r requirements.txt && python build.py`
+- Deploy command: `npx wrangler deploy`
+
+The domain is `site_url` in `data/school.json`. The `demo` branch holds a built copy for the older GitHub Pages link. Build that copy with `SITE_URL=https://manima-group.github.io/kizian-school-website python build.py`.
 
 ## How enquiries work
 

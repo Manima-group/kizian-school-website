@@ -11,6 +11,8 @@ import functools
 import hashlib
 import http.server
 import json
+import os
+import re
 import shutil
 from datetime import date
 from pathlib import Path
@@ -20,6 +22,15 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
+
+# Read by Cloudflare: browsers keep photos, styles and fonts for a day.
+HEADERS = """\
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/assets/*
+  Cache-Control: public, max-age=86400
+"""
 
 
 def load(name):
@@ -75,10 +86,16 @@ def school_schema(school, address, site_url):
     return data
 
 
-def build():
+def short_links(html):
+    """Link to /about instead of /about.html, the address Cloudflare serves, so visitors skip a redirect."""
+    html = re.sub(r'href="index\.html(["#?])', r'href="./\1', html)
+    return re.sub(r'href="([a-z0-9-]+)\.html(["#?])', r'href="\1\2', html)
+
+
+def build(local=False):
     school = load("school")
     address = school["address"]
-    site_url = school["site_url"].rstrip("/")
+    site_url = os.environ.get("SITE_URL", school["site_url"]).rstrip("/")
     words = {"phone1": school["phones"][0]["label"], "phone2": school["phones"][1]["label"], "session": school["session"]}
     pages, kiddo, faq = (fill(load(n), words) for n in ("pages", "kiddo", "faq"))
     programs = load("programs")
@@ -109,18 +126,16 @@ def build():
         year=date.today().year,
     )
     for page in pages:
-        page = {"hidden": False, "heading": None, "path": "" if page["url"] == "index.html" else page["url"], **page}
+        page = {"hidden": False, "heading": None, "path": page["url"].removesuffix(".html").replace("index", ""), **page}
         name = page["url"].removesuffix(".html")
         html = env.get_template(page["url"]).render(page=page, kiddo=kiddo.get(name), has_gallery=name in ("index", "gallery"))
-        (DIST / page["url"]).write_text(html, encoding="utf-8")
+        (DIST / page["url"]).write_text(html if local else short_links(html), encoding="utf-8")
 
     (DIST / ".nojekyll").touch()
-    host = urlsplit(site_url).hostname or ""
-    if host and not host.endswith(".github.io"):
-        (DIST / "CNAME").write_text(host + "\n")  # tells GitHub Pages which domain to answer on
+    (DIST / "_headers").write_text(HEADERS)
     robots = "User-agent: *\nAllow: /\n"
     if site_url:
-        urls = "".join(f"<url><loc>{site_url}/{'' if p['url'] == 'index.html' else p['url']}</loc></url>" for p in pages if not p.get("hidden"))
+        urls = "".join(f"<url><loc>{site_url}/{p['url'].removesuffix('.html').replace('index', '')}</loc></url>" for p in pages if not p.get("hidden"))
         (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
         robots += f"Sitemap: {site_url}/sitemap.xml\n"
     (DIST / "robots.txt").write_text(robots)
@@ -131,7 +146,7 @@ def main():
     parser = argparse.ArgumentParser(description="Build the Kidzian website")
     parser.add_argument("--serve", action="store_true", help="view the site at http://localhost:8000 after building")
     args = parser.parse_args()
-    build()
+    build(local=args.serve)
     if args.serve:
         handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=DIST)
         print("Open http://localhost:8000 (Ctrl+C to stop)")

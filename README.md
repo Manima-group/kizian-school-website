@@ -33,6 +33,7 @@ Run `python build.py` after every change. A few sentences also mention ages and 
 
 The website runs on Cloudflare at https://kidzianmalkajgiri.in. `wrangler.jsonc` holds the settings. When this repository is connected to Cloudflare, every change merged into `main` is built and published by itself.
 
+- Production branch: `main`
 - Build command: `pip install -r requirements.txt && python build.py`
 - Deploy command: `npx wrangler deploy`
 

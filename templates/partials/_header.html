@@ -1,0 +1,14 @@
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap">
+ <div class="tb-l">{% if school.admissions_open %}<span class="pill-gold">ADMISSIONS OPEN {{ school.session }}</span>{% endif %}<span class="tb-addr">{{ school.address.short }}</span></div>
+ <div class="tb-r"><span class="tb-hours">{{ school.hours.short }}</span>{% for p in school.phones %}<a href="tel:{{ p.dial }}">{{ p.label }}</a>{% endfor %}</div>
+</div></div>
+<header id="top"><div class="wrap nav">
+ <a class="brand" href="index.html" aria-label="Kidzian home"><img class="brand-logo" src="assets/img/logo.webp" alt="Kidzian logo" width="56" height="56"><div><b>KIDZIAN</b><small>Pre-school that makes a big difference</small></div></a>
+ <nav class="menu" id="menu" aria-label="Main">
+  {% for p in nav %}<a href="{{ p.url }}"{% if p.url == page.url %} class="on" aria-current="page"{% endif %}>{{ p.label }}</a>{% endfor %}
+ </nav>
+ <a href="contact.html" class="btn btn-navy">Book a Visit</a>
+ <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+

@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block main %}
+{% for part in ['hero', 'stats', 'about', 'programs', 'why', 'approach', 'founder', 'reviews', 'milestone', 'gallery', 'visit', 'cta'] %}{% include 'partials/' ~ part ~ '.html' %}
+{% endfor %}{% endblock %}

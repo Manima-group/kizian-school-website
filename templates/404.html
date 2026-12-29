@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="prose"><div class="wrap nf"><img src="assets/img/kiddo/think.webp" alt="Kiddo thinking" width="300" height="360"><p>{% for p in nav %}<a class="btn btn-navy" href="{{ p.url }}">{{ p.label }}</a> {% endfor %}</p></div></section>
+{% endblock %}

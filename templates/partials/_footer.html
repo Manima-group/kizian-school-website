@@ -1,0 +1,9 @@
+<footer><div class="wrap">
+ <div class="f-grid">
+  <div><a class="brand" href="index.html"><img class="brand-logo" src="assets/img/logo.webp" alt="Kidzian logo" width="56" height="56"><div><b>KIDZIAN</b><small>Malkajgiri</small></div></a><p style="margin-top:1rem">Pre-school that makes a big difference. A safe and joyful place for children to learn, explore and grow.</p></div>
+  <div><h4>Quick links</h4>{% for p in nav %}<a href="{{ p.url }}">{{ p.label }}</a>{% endfor %}<a href="about.html#founder">Our Founder</a><a href="privacy.html">Privacy</a></div>
+  <div><h4>Programs</h4>{% for p in programs %}<a href="programs.html#{{ p.id }}">{{ p.name }} ({{ p.short_ages }})</a>{% endfor %}</div>
+  <div><h4>Visit us</h4><p>{{ full_address }}</p><a href="tel:{{ school.phones[0].dial }}" style="margin-top:.6rem">{{ school.phones[0].label }}</a><a href="tel:{{ school.phones[1].dial }}">{{ school.phones[1].label }}</a><p style="margin-top:.4rem">{{ school.hours.short }}</p></div>
+ </div>
+ <div class="f-bottom"><span>© {{ year }} Kidzian Malkajgiri. All rights reserved.</span><span>{{ school.tagline }}</span></div>
+</div></footer>

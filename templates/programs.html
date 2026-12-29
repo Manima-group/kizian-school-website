@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="compare"><div class="wrap">
+ <div class="sec-head reveal"><span class="eyebrow">At a glance</span><h2>Ages and timings</h2><p>All classes start at 9:00 AM.</p></div>
+ <table class="ctable reveal">
+  <thead><tr><th scope="col">Class</th><th scope="col">Age</th><th scope="col">Timing</th></tr></thead>
+  <tbody>{% for p in programs %}<tr><th scope="row"><a href="#{{ p.id }}">{{ p.name }}</a></th><td>{{ p.ages }}</td><td>{{ p.time }}</td></tr>{% endfor %}</tbody>
+ </table>
+</div></section>
+<section class="pdetails"><div class="wrap">
+{% for p in programs %}<article class="pd reveal" id="{{ p.id }}">
+ <img src="assets/img/programs/{{ loop.index0 }}.webp" alt="{{ p.alt }}" width="960" height="660" loading="lazy">
+ <div>
+  <span class="eyebrow">{{ p.name }}</span>
+  <h2>{{ p.headline }}</h2>
+  <div class="pd-meta"><span>{{ p.ages }}</span><span class="t">{{ p.time }}</span></div>
+  <p>{{ p.text }}</p>
+  <ul>{% for f in p.focus %}<li>{{ f }}</li>{% endfor %}</ul>
+  <a class="btn btn-navy" href="contact.html?program={{ p.id }}">Enquire for {{ p.name }} {{ icon.arrow }}</a>
+ </div>
+</article>
+{% endfor %}</div></section>
+{% include 'partials/cta.html' %}
+{% endblock %}

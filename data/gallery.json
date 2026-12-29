@@ -1,0 +1,184 @@
+{
+ "events": [
+  {
+   "id": "republic",
+   "name": "Republic Day"
+  },
+  {
+   "id": "children",
+   "name": "Children's Day"
+  },
+  {
+   "id": "fancy",
+   "name": "Fancy Dress"
+  },
+  {
+   "id": "first",
+   "name": "1st Day of School"
+  }
+ ],
+ "items": [
+  {
+   "file": "1000245656.webp",
+   "thumb": "1000245656.webp",
+   "event": "republic",
+   "caption": "Happy Republic Day from our little patriots",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245655.webp",
+   "thumb": "1000245655.webp",
+   "event": "republic",
+   "caption": "Republic Day circle dance with flags",
+   "width": 560,
+   "height": 420
+  },
+  {
+   "file": "1000245667.webp",
+   "thumb": "1000245667.webp",
+   "event": "first",
+   "caption": "A happy first day at Kidzian",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245669.webp",
+   "thumb": "1000245669.webp",
+   "event": "fancy",
+   "caption": "Fancy Dress: our little mango",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245671.mp4",
+   "thumb": "1000245671.jpg",
+   "event": "fancy",
+   "caption": "Fancy Dress: the pineapple takes the stage",
+   "width": 420,
+   "height": 746,
+   "length_label": "0:18"
+  },
+  {
+   "file": "1000245650.webp",
+   "thumb": "1000245650.webp",
+   "event": "republic",
+   "caption": "Waving the tricolour on Republic Day",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245653.webp",
+   "thumb": "1000245653.webp",
+   "event": "children",
+   "caption": "Children's Day fun on stage",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245657.webp",
+   "thumb": "1000245657.webp",
+   "event": "republic",
+   "caption": "Proudly holding the flag",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245666.webp",
+   "thumb": "1000245666.webp",
+   "event": "fancy",
+   "caption": "Fancy Dress: a shiny red apple",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245660.webp",
+   "thumb": "1000245660.webp",
+   "event": "children",
+   "caption": "Children's Day ramp walk in traditional dress",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245654.webp",
+   "thumb": "1000245654.webp",
+   "event": "republic",
+   "caption": "Tricolour face paint for Republic Day",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245670.mp4",
+   "thumb": "1000245670.jpg",
+   "event": "republic",
+   "caption": "Getting a tricolour face paint",
+   "width": 420,
+   "height": 746,
+   "length_label": "0:04"
+  },
+  {
+   "file": "1000245668.webp",
+   "thumb": "1000245668.webp",
+   "event": "first",
+   "caption": "First-day photo with family",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245652.webp",
+   "thumb": "1000245652.webp",
+   "event": "fancy",
+   "caption": "Fancy Dress: a big red heart",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245658.webp",
+   "thumb": "1000245658.webp",
+   "event": "children",
+   "caption": "Children's Day ramp walk with family",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245661.webp",
+   "thumb": "1000245661.webp",
+   "event": "children",
+   "caption": "Children's Day: a royal ramp walk",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245664.webp",
+   "thumb": "1000245664.webp",
+   "event": "fancy",
+   "caption": "Fancy Dress Competition on stage",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "1000245665.webp",
+   "thumb": "1000245665.webp",
+   "event": "children",
+   "caption": "Children's Day: a big hug on stage",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245659.webp",
+   "thumb": "1000245659.webp",
+   "event": "children",
+   "caption": "Children's Day ramp walk, hand in hand",
+   "width": 315,
+   "height": 560
+  },
+  {
+   "file": "1000245663.webp",
+   "thumb": "1000245663.webp",
+   "event": "children",
+   "caption": "Children's Day: making a heart together",
+   "width": 315,
+   "height": 560
+  }
+ ]
+}

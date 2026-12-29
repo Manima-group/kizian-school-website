@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="prose"><div class="wrap">
+ <h2>Your enquiry</h2>
+ <p>When you fill in the enquiry form, this website opens WhatsApp with your message ready to send. Your details go to the school only when you tap Send in WhatsApp. This website does not keep a copy.</p>
+ <h2>The class finder</h2>
+ <p>The date of birth you enter is used on your own device to show the matching class. It is not sent anywhere.</p>
+ <h2>Photos of our children</h2>
+ <p>We show photos and videos of school events with parents' permission. To have a photo of your child removed, call us on {% for p in school.phones %}<a href="tel:{{ p.dial }}">{{ p.label }}</a>{{ ' or ' if not loop.last }}{% endfor %}.</p>
+ <h2>Cookies and other services</h2>
+ <p>This website sets no cookies of its own and has no advertising or visitor tracking. The map comes from Google Maps, and enquiries use WhatsApp. Both follow their own privacy policies.</p>
+</div></section>
+{% endblock %}

@@ -1,0 +1,66 @@
+/* fonts, served from this site */
+@font-face{font-family:'Fraunces';font-weight:500 600;font-display:swap;src:url(../fonts/fraunces.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400 700;font-display:swap;src:url(../fonts/plus-jakarta-sans.woff2) format('woff2')}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--navy);padding:.7rem 1.1rem;border-radius:12px;font-weight:700}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.more{text-align:center;margin-top:40px}
+.prog .body a svg{width:16px;height:16px}
+.form-err{color:#b3341f;font-weight:600;margin-top:.6rem;font-size:.92rem}
+.form-err:empty{display:none}
+.fab svg{width:26px;height:26px}
+
+/* heading band on every page except the home page */
+.page-head{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#1f548c 0%,#3f80bf 70%,#7fb3dc 100%);padding:clamp(34px,5vw,64px) 0 clamp(92px,11vw,140px)}
+.page-head::before{content:"";position:absolute;right:9%;top:26px;width:92px;height:92px;border-radius:50%;background:#f8d45b;box-shadow:0 0 0 22px rgba(255,231,163,.28)}
+.page-head .wrap{position:relative}
+.page-head h1{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);max-width:15em}
+.page-head p{margin-top:.9rem;font-size:1.12rem;max-width:36em}
+.crumbs{display:flex;gap:.6rem;font-size:.9rem;font-weight:600;margin-bottom:1.1rem}
+.ph-hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(48px,7vw,90px)}
+.page-head~.about{padding-top:clamp(56px,7vw,96px)}
+@media(max-width:600px){.page-head::before{width:36px;height:36px;top:20px;right:7%;box-shadow:0 0 0 9px rgba(255,231,163,.28)}}
+
+/* programs */
+.compare{padding-bottom:0}
+.ctable{width:100%;max-width:860px;margin:auto;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.ctable th,.ctable td{text-align:left;padding:15px 22px;border-top:1px solid var(--line)}
+.ctable thead th{background:var(--navy);color:#fff;border:0}
+.ctable tbody th{color:var(--navy)}
+.pdetails .wrap{display:grid;gap:clamp(48px,7vw,88px)}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;scroll-margin-top:110px}
+.pd>img{border-radius:28px;box-shadow:var(--sh-h);width:100%}
+.pd:nth-child(even)>img{order:2}
+.pd h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+.pd-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.pd-meta span{font-size:.88rem;font-weight:700;padding:.35rem .85rem;border-radius:999px;background:var(--sky-l);color:var(--navy)}
+.pd-meta .t{background:var(--gold-l);color:#7c5406}
+.pd ul{list-style:none;padding:0;margin:1.1rem 0 1.6rem;display:grid;gap:.5rem;font-weight:600;color:var(--ink)}
+.pd li::before{content:"★";color:var(--gold);margin-right:.6rem}
+
+/* admissions */
+.adm-steps{padding-bottom:0}
+.finder{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;background:var(--navy);color:#d6e3f2;border-radius:28px;padding:clamp(24px,4vw,48px)}
+.finder h2{color:#fff;font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:.8rem}
+.finder .eyebrow{color:#ffd979}
+.finder form{background:#fff;color:var(--text);border-radius:22px;padding:24px;display:grid;gap:12px}
+.finder label{font-weight:700;color:var(--ink)}
+.finder .btn{justify-content:center}
+#finderOut:not(:empty){background:var(--cream);border-radius:14px;padding:16px;display:grid;gap:8px}
+#finderOut b{font-family:var(--serif);font-size:1.4rem;color:var(--navy)}
+.faq-list{max-width:820px;margin:auto;display:grid;gap:12px}
+.faq details{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);padding:17px 0}
+.faq details p{padding-bottom:18px}
+
+/* privacy and page not found */
+.prose .wrap{max-width:760px}
+.prose h2{font-size:1.6rem;margin:2rem 0 .6rem}
+.prose h2:first-child{margin-top:0}
+.nf{text-align:center}
+.nf img{margin:0 auto 24px;width:200px}
+.nf .btn{margin:5px}
+@media(max-width:920px){.pd,.finder{grid-template-columns:1fr}.pd:nth-child(even)>img{order:0}}
+@media(max-width:600px){.ctable th,.ctable td{padding:12px 10px;font-size:.88rem}}
+.g-min{flex:none;align-self:flex-start;border-radius:50%;border:0;background:var(--cream);color:var(--muted);cursor:pointer}
+@media(min-width:601px){.g-min{width:30px;height:30px}}

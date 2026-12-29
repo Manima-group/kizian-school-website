@@ -1,0 +1,25 @@
+{
+ "name": "Kidzian Malkajgiri",
+ "tagline": "Pre-school that makes a big difference",
+ "site_url": "https://kidzianmalkajgiri.in",
+ "session": "2026–27",
+ "admissions_open": true,
+ "phones": [
+  {"dial": "+919642582342", "label": "96425 82342"},
+  {"dial": "+918106112810", "label": "81061 12810"}
+ ],
+ "whatsapp": "919642582342",
+ "address": {
+  "short": "Opp. SBI Bank, Sanjay Nagar, Malkajgiri",
+  "street": "Opp. SBI Bank, Sanjay Nagar, Malkajgiri",
+  "city": "Secunderabad",
+  "state": "Telangana",
+  "pin": "500047"
+ },
+ "map_query": "Kidzian Sanjay Nagar Malkajgiri Secunderabad",
+ "hours": {"short": "Mon–Sat · 9 AM – 6 PM", "long": "Monday – Saturday, 9:00 AM – 6:00 PM", "opens": "09:00", "closes": "18:00"},
+ "rating": "4.6",
+ "years": 15,
+ "children": 2000,
+ "founder": "Mrs. Radha Reddy"
+}

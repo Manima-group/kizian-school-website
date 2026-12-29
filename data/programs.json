@@ -1,0 +1,20 @@
+[
+ {"id": "play-school", "name": "Play School", "ages": "2–3 years", "short_ages": "2–3 yrs", "from_age": 2, "time": "9:00 AM – 12:00 PM", "alt": "A child playing near the swings",
+  "text": "A warm first-school experience. Children explore, play, and grow social skills in a safe, structured setting.",
+  "headline": "A gentle first step away from home", "focus": ["Exploring and free play", "Making friends and sharing", "A safe, structured routine"]},
+ {"id": "nursery", "name": "Nursery", "ages": "3–4 years", "short_ages": "3–4 yrs", "from_age": 3, "time": "9:00 AM – 12:30 PM", "alt": "A child painting at an easel",
+  "text": "Curiosity-driven learning through art, music, storytelling and hands-on activities that spark creativity.",
+  "headline": "Curiosity leads the way", "focus": ["Art and music", "Storytelling", "Hands-on activities"]},
+ {"id": "junior-kg", "name": "Junior KG", "ages": "4–5 years", "short_ages": "4–5 yrs", "from_age": 4, "time": "9:00 AM – 2:00 PM", "alt": "A child in the school garden",
+  "text": "Your child moves confidently into the preschool years with early reading, writing and numbers.",
+  "headline": "First words, first numbers", "focus": ["Early reading", "Early writing", "Numbers"]},
+ {"id": "senior-kg", "name": "Senior KG", "ages": "5–6 years", "short_ages": "5–6 yrs", "from_age": 5, "time": "9:00 AM – 3:00 PM", "alt": "A child reading a book",
+  "text": "School readiness: building literacy, numeracy and a confident transition to primary school.",
+  "headline": "Ready for big school", "focus": ["Literacy", "Numeracy", "A confident move to primary school"]},
+ {"id": "grade-1", "name": "Grade 1", "ages": "6+ years", "short_ages": "6+ yrs", "from_age": 6, "time": "9:00 AM – 3:00 PM", "alt": "A child with alphabet blocks",
+  "text": "A confident next step with a strong foundation in core learning and joyful classroom discovery.",
+  "headline": "A strong foundation", "focus": ["Core learning", "Joyful classroom discovery", "Growing confidence"]},
+ {"id": "grade-2", "name": "Grade 2", "ages": "7+ years", "short_ages": "7+ yrs", "from_age": 7, "time": "9:00 AM – 3:00 PM", "alt": "A child exploring art and colour",
+  "text": "Growing knowledge, independence, and curiosity through a supportive, engaging school day.",
+  "headline": "Thinking for themselves", "focus": ["Growing knowledge", "Independence", "Curiosity"]}
+]

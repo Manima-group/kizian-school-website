@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.hidden %}<base href="{{ base_path }}">
+<meta name="robots" content="noindex">
+{% endif %}<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="#12355b">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ school.name }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+{% if site_url and not page.hidden %}<link rel="canonical" href="{{ site_url }}/{{ page.path }}">
+<meta property="og:url" content="{{ site_url }}/{{ page.path }}">
+<meta property="og:image" content="{{ site_url }}/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}<script>(function(){var n=navigator,c=n.connection||{},l=matchMedia("(prefers-reduced-motion: reduce)").matches||c.saveData||/2g|3g/.test(c.effectiveType||"")||(n.deviceMemory&&n.deviceMemory<=2)||(n.hardwareConcurrency&&n.hardwareConcurrency<=2);if(l)document.documentElement.classList.add("lite")})()</script>
+<noscript><style>.reveal,.pg-rv{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v={{ version }}">
+<link rel="stylesheet" href="assets/css/pages.css?v={{ version }}">
+{% if page.url == 'index.html' %}<script type="application/ld+json">{{ schema|tojson }}</script>
+{% endif %}</head>
+<body>
+{% include 'partials/_header.html' %}
+<main id="main">
+{% if page.heading %}<div class="page-head"><div class="wrap">
+ {% if not page.hidden %}<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">{{ page.label }}</span></nav>{% endif %}
+ <h1>{{ page.heading }}</h1>
+ <p>{{ page.intro }}</p>
+</div><svg class="ph-hills" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58C200 14 380 26 600 48S1010 70 1200 30V90H0Z" fill="#9fbf6a"/><path d="M0 74C240 44 460 60 700 72S1060 74 1200 58V90H0Z" fill="#86a95a"/></svg></div>
+{% endif %}{% block main %}{% endblock %}
+</main>
+{% include 'partials/_footer.html' %}
+{% if has_gallery %}{% include 'partials/_lightbox.html' %}{% endif %}
+{% if kiddo %}{% include 'partials/_guide.html' %}
+<script type="application/json" id="kiddo-data">{{ kiddo|tojson }}</script>
+{% else %}<a class="fab" href="tel:{{ school.phones[0].dial }}" aria-label="Call Kidzian">{{ icon.phone }}</a>
+{% endif %}<script src="assets/js/site.js?v={{ version }}" defer></script>
+{% if page.url == 'index.html' %}<script src="assets/js/picker.js?v={{ version }}" defer></script>
+{% endif %}{% if kiddo %}<script src="assets/js/guide.js?v={{ version }}" defer></script>
+{% endif %}{% block scripts %}{% endblock %}
+</body>
+</html>

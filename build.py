@@ -133,6 +133,11 @@ def build(local=False):
 
     (DIST / ".nojekyll").touch()
     (DIST / "_headers").write_text(HEADERS)
+    # Google Search Console's proof that the school owns the site: keep it, or the ownership is lost.
+    # The _redirects line makes Cloudflare serve it at its .html address, without its usual redirect.
+    if token := school["google_verification"]:
+        (DIST / f"{token}.html").write_text(f"google-site-verification: {token}.html\n")
+        (DIST / "_redirects").write_text(f"/{token}.html /{token} 200\n")
     robots = "User-agent: *\nAllow: /\n"
     if site_url:
         urls = "".join(f"<url><loc>{site_url}/{p['url'].removesuffix('.html').replace('index', '')}</loc></url>" for p in pages if not p.get("hidden"))

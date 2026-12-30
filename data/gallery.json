@@ -5,6 +5,14 @@
    "name": "Our School"
   },
   {
+   "id": "learn",
+   "name": "Learning"
+  },
+  {
+   "id": "play",
+   "name": "Playtime"
+  },
+  {
    "id": "republic",
    "name": "Republic Day"
   },
@@ -31,12 +39,44 @@
    "height": 420
   },
   {
+   "file": "1000248501.webp",
+   "thumb": "1000248501.webp",
+   "event": "learn",
+   "caption": "Learning new words with picture cards",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248497.webp",
+   "thumb": "1000248497.webp",
+   "event": "play",
+   "caption": "Ride-on fun in the play area",
+   "width": 560,
+   "height": 373
+  },
+  {
    "file": "1000245656.webp",
    "thumb": "1000245656.webp",
    "event": "republic",
    "caption": "Happy Republic Day from our little patriots",
    "width": 420,
    "height": 560
+  },
+  {
+   "file": "1000248506.webp",
+   "thumb": "1000248506.webp",
+   "event": "learn",
+   "caption": "Building tall with big blocks",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248499.webp",
+   "thumb": "1000248499.webp",
+   "event": "play",
+   "caption": "Slide time with friends",
+   "width": 560,
+   "height": 373
   },
   {
    "file": "1000245655.webp",
@@ -47,12 +87,44 @@
    "height": 420
   },
   {
+   "file": "1000248510.webp",
+   "thumb": "1000248510.webp",
+   "event": "learn",
+   "caption": "Big smiles at colouring time",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248502.webp",
+   "thumb": "1000248502.webp",
+   "event": "play",
+   "caption": "Playing with cones on the lawn",
+   "width": 560,
+   "height": 373
+  },
+  {
    "file": "1000245667.webp",
    "thumb": "1000245667.webp",
    "event": "first",
    "caption": "A happy first day at Kidzian",
    "width": 420,
    "height": 560
+  },
+  {
+   "file": "1000248507.webp",
+   "thumb": "1000248507.webp",
+   "event": "learn",
+   "caption": "Threading beads together",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248500.webp",
+   "thumb": "1000248500.webp",
+   "event": "play",
+   "caption": "Taking turns on the slide",
+   "width": 560,
+   "height": 373
   },
   {
    "file": "1000245669.webp",
@@ -63,12 +135,44 @@
    "height": 560
   },
   {
+   "file": "1000248512.webp",
+   "thumb": "1000248512.webp",
+   "event": "learn",
+   "caption": "Colouring a green turtle",
+   "width": 420,
+   "height": 630
+  },
+  {
+   "file": "1000248505.webp",
+   "thumb": "1000248505.webp",
+   "event": "learn",
+   "caption": "Colouring together at the table",
+   "width": 560,
+   "height": 373
+  },
+  {
    "file": "1000248563.webp",
    "thumb": "1000248563.webp",
    "event": "campus",
    "caption": "The Kidzian Malkajgiri building",
    "width": 560,
    "height": 420
+  },
+  {
+   "file": "1000248509.webp",
+   "thumb": "1000248509.webp",
+   "event": "learn",
+   "caption": "Busy little hands at work",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248511.webp",
+   "thumb": "1000248511.webp",
+   "event": "learn",
+   "caption": "Colouring books open, everyone busy",
+   "width": 560,
+   "height": 373
   },
   {
    "file": "1000245671.mp4",
@@ -78,6 +182,22 @@
    "width": 420,
    "height": 746,
    "length_label": "0:18"
+  },
+  {
+   "file": "1000248504.webp",
+   "thumb": "1000248504.webp",
+   "event": "learn",
+   "caption": "Helping each other colour",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248508.webp",
+   "thumb": "1000248508.webp",
+   "event": "learn",
+   "caption": "Deep in concentration",
+   "width": 560,
+   "height": 373
   },
   {
    "file": "1000245650.webp",

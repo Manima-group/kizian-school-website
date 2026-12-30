@@ -13,6 +13,10 @@
    "name": "Playtime"
   },
   {
+   "id": "fun",
+   "name": "Celebrations"
+  },
+  {
    "id": "republic",
    "name": "Republic Day"
   },
@@ -39,12 +43,28 @@
    "height": 420
   },
   {
+   "file": "1000248693.webp",
+   "thumb": "1000248693.webp",
+   "event": "children",
+   "caption": "Kidzian Children's Day, all dressed up",
+   "width": 560,
+   "height": 420
+  },
+  {
    "file": "1000248501.webp",
    "thumb": "1000248501.webp",
    "event": "learn",
    "caption": "Learning new words with picture cards",
    "width": 560,
    "height": 373
+  },
+  {
+   "file": "1000248718.webp",
+   "thumb": "1000248718.webp",
+   "event": "fun",
+   "caption": "Merry Christmas from our little Santas",
+   "width": 560,
+   "height": 315
   },
   {
    "file": "1000248497.webp",
@@ -55,6 +75,14 @@
    "height": 373
   },
   {
+   "file": "1000248686.webp",
+   "thumb": "1000248686.webp",
+   "event": "learn",
+   "caption": "Morning yoga, arms up high",
+   "width": 560,
+   "height": 315
+  },
+  {
    "file": "1000245656.webp",
    "thumb": "1000245656.webp",
    "event": "republic",
@@ -63,10 +91,26 @@
    "height": 560
   },
   {
+   "file": "1000248706.webp",
+   "thumb": "1000248706.webp",
+   "event": "fun",
+   "caption": "Blue Colour Day with our paper peacock",
+   "width": 560,
+   "height": 420
+  },
+  {
    "file": "1000248506.webp",
    "thumb": "1000248506.webp",
    "event": "learn",
    "caption": "Building tall with big blocks",
+   "width": 560,
+   "height": 373
+  },
+  {
+   "file": "1000248695.webp",
+   "thumb": "1000248695.webp",
+   "event": "play",
+   "caption": "Clapping for a friend on the slide",
    "width": 560,
    "height": 373
   },
@@ -79,6 +123,14 @@
    "height": 373
   },
   {
+   "file": "1000248719.webp",
+   "thumb": "1000248719.webp",
+   "event": "learn",
+   "caption": "Watching the trains on a school trip",
+   "width": 560,
+   "height": 304
+  },
+  {
    "file": "1000245655.webp",
    "thumb": "1000245655.webp",
    "event": "republic",
@@ -87,12 +139,28 @@
    "height": 420
   },
   {
+   "file": "1000248688.webp",
+   "thumb": "1000248688.webp",
+   "event": "play",
+   "caption": "Splash! Fruit and vegetable water play",
+   "width": 420,
+   "height": 560
+  },
+  {
    "file": "1000248510.webp",
    "thumb": "1000248510.webp",
    "event": "learn",
    "caption": "Big smiles at colouring time",
    "width": 560,
    "height": 373
+  },
+  {
+   "file": "1000248712.webp",
+   "thumb": "1000248712.webp",
+   "event": "fun",
+   "caption": "Our little jungle animals",
+   "width": 560,
+   "height": 420
   },
   {
    "file": "1000248502.webp",

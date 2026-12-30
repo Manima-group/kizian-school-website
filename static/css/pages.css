@@ -71,5 +71,5 @@ footer .credit{display:flex;align-items:center;gap:.6rem;width:max-content;margi
 .credit:hover img{transform:scale(1.05)}
 /* keep the credit clear of Kiddo's caption bar: to the right of it on computers, above it on smaller screens */
 @media(min-width:1001px){footer .credit{margin:26px 0 0 auto;padding-right:0}}
-@media(max-width:1000px){footer:has(.credit){padding-bottom:180px}}
-@media(max-width:600px){footer:has(.credit){padding-bottom:72px}}
+@media(max-width:1000px){footer{padding-bottom:180px}}
+@media(max-width:600px){footer{padding-bottom:168px}}

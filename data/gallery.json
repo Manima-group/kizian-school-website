@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "id": "campus",
+   "name": "Our School"
+  },
+  {
    "id": "republic",
    "name": "Republic Day"
   },
@@ -18,6 +22,14 @@
   }
  ],
  "items": [
+  {
+   "file": "1000248561.webp",
+   "thumb": "1000248561.webp",
+   "event": "campus",
+   "caption": "Our school gate in Sanjay Nagar, Malkajgiri",
+   "width": 560,
+   "height": 420
+  },
   {
    "file": "1000245656.webp",
    "thumb": "1000245656.webp",
@@ -49,6 +61,14 @@
    "caption": "Fancy Dress: our little mango",
    "width": 420,
    "height": 560
+  },
+  {
+   "file": "1000248563.webp",
+   "thumb": "1000248563.webp",
+   "event": "campus",
+   "caption": "The Kidzian Malkajgiri building",
+   "width": 560,
+   "height": 420
   },
   {
    "file": "1000245671.mp4",
@@ -84,6 +104,14 @@
    "height": 560
   },
   {
+   "file": "1000248558.webp",
+   "thumb": "1000248558.webp",
+   "event": "campus",
+   "caption": "Opening doors for learning with care",
+   "width": 560,
+   "height": 420
+  },
+  {
    "file": "1000245666.webp",
    "thumb": "1000245666.webp",
    "event": "fancy",
@@ -117,6 +145,14 @@
    "length_label": "0:04"
   },
   {
+   "file": "1000248565.webp",
+   "thumb": "1000248565.webp",
+   "event": "campus",
+   "caption": "Kidzian Malkajgiri from the street",
+   "width": 420,
+   "height": 876
+  },
+  {
    "file": "1000245668.webp",
    "thumb": "1000245668.webp",
    "event": "first",
@@ -147,6 +183,14 @@
    "caption": "Children's Day: a royal ramp walk",
    "width": 315,
    "height": 560
+  },
+  {
+   "file": "1000248562.webp",
+   "thumb": "1000248562.webp",
+   "event": "campus",
+   "caption": "Admissions open at our Malkajgiri campus",
+   "width": 560,
+   "height": 420
   },
   {
    "file": "1000245664.webp",

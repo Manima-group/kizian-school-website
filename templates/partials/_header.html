@@ -4,7 +4,7 @@
  <div class="tb-r"><span class="tb-hours">{{ school.hours.short }}</span>{% for p in school.phones %}<a href="tel:{{ p.dial }}">{{ p.label }}</a>{% endfor %}</div>
 </div></div>
 <header id="top"><div class="wrap nav">
- <a class="brand" href="index.html" aria-label="Kidzian home"><img class="brand-logo" src="assets/img/logo.webp" alt="Kidzian logo" width="56" height="56"><div><b>KIDZIAN</b><small>Pre-school that makes a big difference</small></div></a>
+ <a class="brand" href="index.html" aria-label="Kidzian home"><img class="brand-logo" src="assets/img/logo.webp" alt="" width="56" height="56"><div><img class="wordmark" src="assets/img/kidzian-wordmark.webp" alt="KIDZIAN" width="640" height="157"><small>Pre-school that makes a big difference</small></div></a>
  <nav class="menu" id="menu" aria-label="Main">
   {% for p in nav %}<a href="{{ p.url }}"{% if p.url == page.url %} class="on" aria-current="page"{% endif %}>{{ p.label }}</a>{% endfor %}
  </nav>

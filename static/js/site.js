@@ -1,8 +1,9 @@
 (()=>{
 const hd=document.getElementById('top'),menu=document.getElementById('menu'),bg=document.getElementById('burger');
 const fab=document.querySelector('.fab');addEventListener('scroll',()=>{hd.classList.toggle('scrolled',scrollY>8);fab.classList.toggle('show',scrollY>700)},{passive:true});
-bg.onclick=()=>{const o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
-menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');bg.setAttribute('aria-expanded','false')});
+const setMenu=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu')};
+bg.onclick=()=>setMenu(!menu.classList.contains('open'));
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
 // reveal on scroll (one observer, unobserves once shown)
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
 document.querySelectorAll('.reveal,.reveal-p').forEach(el=>io?io.observe(el):el.classList.add('in'));

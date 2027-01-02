@@ -45,6 +45,7 @@ header.scrolled{box-shadow:0 10px 30px -20px rgba(20,36,58,.45)}
 .menu a:hover::after,.menu a.on::after{transform:scaleX(1)}
 .nav .btn{padding:.75rem 1.3rem}
 .burger{display:none;margin-left:auto;background:none;border:0;padding:.4rem;cursor:pointer;color:var(--navy)}
+.burger .ic-x,.burger[aria-expanded="true"] .ic-bars{display:none}.burger[aria-expanded="true"] .ic-x{display:inline}
 
 /* hero */
 .hero{position:relative;padding:0;min-height:min(820px,calc(100svh - 112px));display:flex;align-items:center;overflow:hidden;isolation:isolate;color:#fff}

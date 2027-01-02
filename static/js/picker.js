@@ -30,8 +30,9 @@ if(document.readyState==='complete')start();else addEventListener('load',start);
 grid.addEventListener('transitionend',e=>{if(e.propertyName==='opacity'||e.propertyName==='transform')reflow()});if('ResizeObserver' in window)new ResizeObserver(reflow).observe(grid);addEventListener('resize',reflow);
 document.fonts&&document.fonts.ready.then(reflow);window.KZ_picker={jumpTo};
 })();
-/* swap in the moving pictures after the page has loaded, so first paint stays fast */
+/* swap in the moving pictures after the page has loaded, so first paint stays fast.
+   data-anim is a small AVIF; browsers that cannot show it get the WebP in data-anim-old */
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.contains('lite'))return;
-const go=()=>document.querySelectorAll('img[data-anim]').forEach(im=>{const s=im.dataset.anim;const a=new Image();a.onload=()=>{im.src=s};a.src=s});
+const go=()=>document.querySelectorAll('img[data-anim]').forEach(im=>{const a=new Image();a.onload=()=>{im.src=a.src};a.onerror=()=>{a.onerror=null;a.src=im.dataset.animOld};a.src=im.dataset.anim});
 const later=()=>('requestIdleCallback' in window)?requestIdleCallback(go,{timeout:1200}):setTimeout(go,300);
 if(document.readyState==='complete')later();else addEventListener('load',later);})();

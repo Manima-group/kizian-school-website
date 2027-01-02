@@ -1,0 +1,80 @@
+{
+ "play-school-in-malkajgiri.html": {
+  "programs": ["play-school"],
+  "photo": "1000248499.webp",
+  "headline": "A gentle first step away from home",
+  "about": [
+   "For most families, play school is the first time a child spends a morning away from home. At Kidzian that first step is a gentle one: a home-like place where two-year-olds can explore, play and get to know other children.",
+   "Mornings are short, from 9:00 AM to 12:00 PM, so little ones are home by lunch."
+  ],
+  "learn_title": "What two-year-olds learn through play",
+  "learn": [
+   {"title": "Being with other children", "text": "Taking turns on the slide, sharing toys and making a first friend are big lessons at this age."},
+   {"title": "Moving and exploring", "text": "Ride-on toys, the play area and big building blocks let children climb, push, stack and try again."},
+   {"title": "Getting used to a routine", "text": "A safe, structured setting helps children learn what comes next, and that home time always comes."}
+  ],
+  "day": [],
+  "photos": ["1000248497.webp", "1000248506.webp", "1000245667.webp"],
+  "extra": {"title": "Helping your child settle in", "text": [
+   "Visit the school together before the first day, so the gate, the play area and the faces are already familiar.",
+   "Keep goodbyes short and cheerful, and say when you will be back. A few tears in the first days are normal at this age, so tell the teacher what comforts your child."
+  ]},
+  "faq": [
+   {"q": "What is the right age for play school?", "a": "Our Play School class is for children aged 2 to 3 years. If your child is about to turn 3, the class finder on the Admissions page shows which class fits today."},
+   {"q": "How long is the play school day?", "a": "Play School runs from 9:00 AM to 12:00 PM."},
+   {"q": "Which class comes after Play School?", "a": "Nursery, for children aged 3 to 4 years. Children can then stay with us up to Grade 2."}
+  ]
+ },
+ "nursery-in-malkajgiri.html": {
+  "programs": ["nursery"],
+  "photo": "1000248510.webp",
+  "headline": "Three-year-olds ask why. We love that.",
+  "about": [
+   "Nursery children want to touch, mix, sing and ask about everything. Our Nursery class is built around that curiosity, with art, music, storytelling and hands-on activities that spark creativity.",
+   "Classes run from 9:00 AM to 12:30 PM, half an hour longer than Play School."
+  ],
+  "learn_title": "What happens in Nursery",
+  "learn": [
+   {"title": "Art and music", "text": "Colouring, making and singing give children new ways to show what they think and feel."},
+   {"title": "Stories", "text": "Listening to a story and talking about it builds new words, imagination and the habit of paying attention."},
+   {"title": "Busy hands", "text": "Threading beads and holding crayons strengthen the small finger movements that writing will need later."}
+  ],
+  "day": [],
+  "photos": ["1000248507.webp", "1000248512.webp", "1000248688.webp"],
+  "extra": {"title": "Is my child ready for Nursery?", "text": [
+   "Age is the best guide: Nursery suits most children from 3 to 4 years. The class finder on the Admissions page shows the class for your child's date of birth.",
+   "If your child has not been to play school, tell us when you call. Every child develops at their own pace, and we can talk about how to make the start easier."
+  ]},
+  "faq": [
+   {"q": "What age is Nursery for?", "a": "Nursery is for children aged 3 to 4 years."},
+   {"q": "What time does Nursery finish?", "a": "Nursery starts at 9:00 AM and finishes at 12:30 PM."},
+   {"q": "How is Nursery different from Play School?", "a": "Play School, for ages 2 to 3, is about settling in, free play and making friends. Nursery adds more art, music, storytelling and hands-on activities."}
+  ]
+ },
+ "lkg-ukg-in-malkajgiri.html": {
+  "programs": ["junior-kg", "senior-kg"],
+  "photo": "1000248509.webp",
+  "headline": "From first words to ready for Grade 1",
+  "about": [
+   "Parents usually say LKG and UKG. At Kidzian the same two years are called Junior KG and Senior KG. Together they take a child from early reading, writing and numbers to the start of primary school.",
+   "The day grows with the child: LKG finishes at 2:00 PM and UKG at 3:00 PM."
+  ],
+  "learn_title": "Two years, step by step",
+  "learn": [
+   {"title": "LKG: early reading and writing", "text": "Junior KG children meet letters and first words, and begin to write."},
+   {"title": "LKG: first numbers", "text": "Numbers start in Junior KG, so that counting feels familiar before the work gets harder."},
+   {"title": "UKG: getting ready for school", "text": "Senior KG builds literacy and numeracy, and the confidence to move on to primary school."}
+  ],
+  "day": [],
+  "photos": ["1000248511.webp", "1000248719.webp", "1000248686.webp"],
+  "extra": {"title": "After UKG", "text": [
+   "Children do not have to change schools after UKG. Kidzian also has Grade 1, from 6 years, and Grade 2, from 7 years.",
+   "If your child is joining us from another school, call us and tell us which class they are in now. Our team will confirm the right class when you visit."
+  ]},
+  "faq": [
+   {"q": "Are LKG and Junior KG the same?", "a": "Yes. Junior KG is our name for LKG, and Senior KG is our name for UKG."},
+   {"q": "What ages are LKG and UKG for?", "a": "LKG (Junior KG) is for children aged 4 to 5 years. UKG (Senior KG) is for children aged 5 to 6 years."},
+   {"q": "What are the LKG and UKG timings?", "a": "Both start at 9:00 AM. LKG finishes at 2:00 PM and UKG at 3:00 PM."}
+  ]
+ }
+}

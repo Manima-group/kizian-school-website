@@ -60,7 +60,8 @@ if(ms){const num=document.getElementById('msNum'),fmt=n=>n.toLocaleString('en-IN
  const countTo=(el,to,dec,D,f)=>{const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,1.8),v=to*e;el.textContent=f?f(Math.round(v)):v.toFixed(dec);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
  const run=()=>{ms.classList.add('go');countTo(num,2000,0,3200,fmt);ms.querySelectorAll('[data-to]').forEach(b=>countTo(b,+b.dataset.to,+(b.dataset.dec||0),1800))};
  if(lite){ms.classList.add('go');num.textContent='2,000';ms.querySelectorAll('[data-to]').forEach(b=>b.textContent=(+b.dataset.to).toFixed(+(b.dataset.dec||0)))}
- else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){run();o.disconnect()}},{threshold:.35}).observe(ms)}
+ // the real numbers are in the page; they go back to 0 only when the section comes into view, ready to count up
+ else{let ready=false;new IntersectionObserver((es,o)=>{const e=es[es.length-1];if(!e.isIntersecting)return;if(!ready){ready=true;num.textContent='0';ms.querySelectorAll('[data-to]').forEach(b=>b.textContent='0')}if(e.intersectionRatio>=.35){run();o.disconnect()}},{threshold:[0,.35]}).observe(ms)}}
 // split section headings into words that rise in
 const heads=[...document.querySelectorAll('.sec-head h2,.rev-top h2,.milestone h2,.cta h2,.f-card h2')];
 heads.forEach(h=>{if(h.querySelector('*'))return;const ws=h.textContent.trim().split(/\s+/);h.setAttribute('aria-label',h.textContent.trim());h.innerHTML=ws.map((w,i)=>`<span class="sw" aria-hidden="true"><span style="--w:${i}">${w}</span></span>`).join(' ')});
@@ -104,5 +105,5 @@ f.onsubmit=e=>{e.preventDefault();const req=[...f.querySelectorAll('[required]')
  if(v('child'))lines.push('Child: '+v('child'));lines.push('Program: '+v('program'));if(v('msg'))lines.push('Message: '+v('msg'));
  const url='https://wa.me/'+f.dataset.whatsapp+'?text='+encodeURIComponent(lines.join('\n'));
  const w=window.open(url,'_blank');if(w)w.opener=null;else location.href=url;
- f.innerHTML='<h3 tabindex="-1">Almost done!</h3><p style="margin-top:.8rem">WhatsApp has opened with your enquiry. Please tap <b>Send</b> there so it reaches the school.</p><p style="margin-top:.8rem"><a class="btn btn-wa" href="'+url+'" target="_blank" rel="noopener">Open WhatsApp again</a></p><p style="margin-top:.8rem">Or call '+calls+'.</p>';f.querySelector('h3').focus()};
+ f.innerHTML='<h2 tabindex="-1">Almost done!</h2><p style="margin-top:.8rem">WhatsApp has opened with your enquiry. Please tap <b>Send</b> there so it reaches the school.</p><p style="margin-top:.8rem"><a class="btn btn-wa" href="'+url+'" target="_blank" rel="noopener">Open WhatsApp again</a></p><p style="margin-top:.8rem">Or call '+calls+'.</p>';f.querySelector('h2').focus()};
 })();

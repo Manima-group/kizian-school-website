@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{# One layout for the pages in data/program_pages.json #}
+{% block main %}
+<section class="pdetails"><div class="wrap">
+ <article class="pd reveal">
+  <img fetchpriority="high" src="assets/gallery/{{ info.photo.file }}" alt="{{ info.photo.caption }}" width="{{ info.photo.width }}" height="{{ info.photo.height }}">
+  <div>
+   <h2>{{ info.headline }}</h2>
+   {% for c in info.classes %}<div class="pd-meta">{% if info.classes|length > 1 %}<span>{{ c.name }}</span>{% endif %}<span>{{ c.ages }}</span><span class="t">{{ c.time }}</span></div>
+   {% endfor %}{% for t in info.about %}<p>{{ t }}</p>
+   {% endfor %}<div class="lp-btns">{% for c in info.classes %}<a class="btn btn-navy" href="contact.html?program={{ c.id }}">Enquire for {{ c.name }} {{ icon.arrow }}</a>{% endfor %}<a class="btn btn-gold" href="tel:{{ school.phones[0].dial }}">Call {{ school.phones[0].label }}</a></div>
+  </div>
+ </article>
+</div></section>
+<section class="lp-learn"><div class="wrap">
+ <div class="sec-head reveal"><h2>{{ info.learn_title }}</h2></div>
+ <div class="lp-cards">{% for c in info.learn %}<div class="lp-card reveal"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>{% endfor %}</div>
+</div></section>
+{% if info.day %}<section class="lp-day"><div class="wrap">
+ <div class="sec-head reveal"><h2>A typical day</h2></div>
+ <table class="ctable reveal"><thead><tr><th scope="col">Time</th><th scope="col">What we do</th></tr></thead><tbody>{% for d in info.day %}<tr><th scope="row">{{ d.time }}</th><td>{{ d.text }}</td></tr>{% endfor %}</tbody></table>
+</div></section>
+{% endif %}<section class="lp-photos"><div class="wrap">
+ <div class="sec-head reveal"><h2>Life at Kidzian</h2><p>Real photos from Kidzian Malkajgiri.</p></div>
+ <div class="lp-cards">{% for g in info.photos %}<figure class="reveal"><img src="assets/img/gallery/{{ g.thumb }}" alt="{{ g.caption }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy"></figure>{% endfor %}</div>
+ <p class="more"><a class="btn btn-navy" href="gallery.html">See all photos {{ icon.arrow }}</a></p>
+</div></section>
+<section class="lp-more"><div class="wrap lp-two">
+ <div class="reveal"><h2>{{ info.extra.title }}</h2>{% for t in info.extra.text %}<p>{{ t }}</p>{% endfor %}</div>
+ <div class="reveal"><h2>Safe at school</h2><p>The campus is secured with CCTV, has child-safe infrastructure and follows strict pick-up protocols.</p><p>You will find us at {{ full_address }}. <a href="contact.html">See the map and visiting hours</a>.</p></div>
+</div></section>
+<section class="faq"><div class="wrap">
+ <div class="sec-head reveal"><h2>Questions parents ask</h2></div>
+ <div class="faq-list reveal">
+ {% for q in info.faq %}<details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+ {% endfor %}{% for q in faq if 'fees' in q.q %}<details><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>
+ {% endfor %}</div>
+ <p class="more">{% for p in program_pages if p.url != page.url %}<a class="btn btn-navy" href="{{ p.url }}">{{ p.heading }}</a> {% endfor %}<a class="btn btn-navy" href="programs.html">All programs</a></p>
+</div></section>
+{% include 'partials/cta.html' %}
+{% endblock %}

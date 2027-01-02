@@ -1,9 +1,9 @@
 <footer><div class="wrap">
  <div class="f-grid">
   <div><a class="brand" href="index.html"><img class="brand-logo" src="assets/img/logo.webp" alt="" width="56" height="56"><div><img class="wordmark" src="assets/img/kidzian-wordmark.webp" alt="KIDZIAN" width="640" height="157"><small>Malkajgiri</small></div></a><p style="margin-top:1rem">Pre-school that makes a big difference. A safe and joyful place for children to learn, explore and grow.</p></div>
-  <div><h4>Quick links</h4>{% for p in nav %}<a href="{{ p.url }}">{{ p.label }}</a>{% endfor %}<a href="about.html#founder">Our Founder</a><a href="privacy.html">Privacy</a></div>
-  <div><h4>Programs</h4>{% for p in programs %}<a href="programs.html#{{ p.id }}">{{ p.name }} ({{ p.short_ages }})</a>{% endfor %}</div>
-  <div><h4>Visit us</h4><p>{{ full_address }}</p><a href="tel:{{ school.phones[0].dial }}" style="margin-top:.6rem">{{ school.phones[0].label }}</a><a href="tel:{{ school.phones[1].dial }}">{{ school.phones[1].label }}</a><p style="margin-top:.4rem">{{ school.hours.short }}</p></div>
+  <div><h2>Quick links</h2>{% for p in nav %}<a href="{{ p.url }}">{{ p.label }}</a>{% endfor %}<a href="about.html#founder">Our Founder</a><a href="privacy.html">Privacy</a></div>
+  <div><h2>Programs</h2>{% for p in programs %}<a href="programs.html#{{ p.id }}">{{ p.name }} ({{ p.short_ages }})</a>{% endfor %}</div>
+  <div><h2>Visit us</h2><p>{{ full_address }}</p><a href="tel:{{ school.phones[0].dial }}" style="margin-top:.6rem">{{ school.phones[0].label }}</a><a href="tel:{{ school.phones[1].dial }}">{{ school.phones[1].label }}</a><p style="margin-top:.4rem">{{ school.hours.short }}</p></div>
  </div>
  <div class="f-bottom"><span>© {{ year }} Kidzian Malkajgiri. All rights reserved.</span><span>{{ school.tagline }}</span></div>
  {% if page.url == 'index.html' %}<a class="credit" href="https://www.manima.co.in" target="_blank" rel="noopener"><span>Designed and developed by</span><img src="assets/img/manima-logo.webp" alt="Manima" width="360" height="312" loading="lazy"></a>{% endif %}

@@ -66,7 +66,7 @@ header.scrolled{box-shadow:0 10px 30px -20px rgba(20,36,58,.45)}
 .stars .on{fill:#f5a800;clip-path:inset(0 calc(100% - var(--r) * 20%) 0 0)}
 .adm{background:#fff;color:var(--text);border-radius:24px;padding:26px;box-shadow:0 30px 60px -28px rgba(6,24,50,.6)}
 .adm .tag{display:inline-block;background:var(--gold-l);color:#8a5d08;font-weight:700;font-size:.78rem;padding:.25rem .7rem;border-radius:999px}
-.adm h3{font-size:1.6rem;margin:.7rem 0 .3rem}
+.adm h2{font-size:1.6rem;margin:.7rem 0 .3rem}
 .adm ul{list-style:none;padding:0;margin:1rem 0 1.3rem;display:grid;gap:.6rem}
 .adm li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem}
 .adm li svg{flex:none;width:20px;height:20px;color:var(--sky);margin-top:2px}
@@ -182,14 +182,14 @@ header.scrolled{box-shadow:0 10px 30px -20px rgba(20,36,58,.45)}
 .step b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-size:1.2rem;margin-bottom:1rem}
 .visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px}
 .info{background:var(--navy);color:#d6e3f2;border-radius:24px;padding:clamp(24px,3.5vw,40px)}
-.info h3{color:#fff;font-size:1.7rem;margin-bottom:1.4rem}
+.info h2{color:#fff;font-size:1.7rem;margin-bottom:1.4rem}
 .row{display:flex;gap:.9rem;padding:14px 0;border-top:1px solid rgba(255,255,255,.12)}
 .row i{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#ffd979}
 .row svg{width:22px;height:22px}
 .row b{display:block;color:#fff}
 .row a{color:#fff;font-weight:600;text-decoration:none;display:block}
 .form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.5vw,40px);box-shadow:var(--sh-h)}
-.form h3{font-size:1.7rem}
+.form h2{font-size:1.7rem}
 .demo{display:inline-block;margin:.6rem 0 1.2rem;font-size:.8rem;font-weight:700;color:#7c5406;background:var(--gold-l);padding:.3rem .75rem;border-radius:999px}
 .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fgrid label{display:flex;flex-direction:column;gap:.35rem;font-weight:600;font-size:.86rem;color:var(--ink)}
@@ -210,7 +210,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sky);box
 /* footer */
 footer{background:var(--navy-d);color:#aebfd4;padding:64px 0 28px;font-size:.95rem}
 .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
-footer h4{color:#fff;font-family:var(--sans);font-size:1rem;margin-bottom:1rem}
+footer h2{color:#fff;font-family:var(--sans);font-weight:700;line-height:inherit;letter-spacing:normal;font-size:1rem;margin-bottom:1rem}
 footer a{color:#d6e3f2;text-decoration:none;display:block;padding:.2rem 0}
 footer a:hover{color:#ffd979}
 footer .brand small{color:#aebfd4}
@@ -273,7 +273,7 @@ footer .brand small{color:#aebfd4}
 .picker .bub.left{left:auto;right:calc(100% + 8px)}
 .picker .bub.left::after{left:auto;right:-7px;border:8px solid transparent;border-left-color:#fff;border-right:0}
 .picker .bub.show{opacity:1;transform:none}
-.pick-hint{text-align:center;color:var(--muted);font-weight:600;font-size:.92rem;margin-top:-28px}
+.pick-hint{text-align:center;color:var(--text);font-weight:600;font-size:.92rem;margin-top:-28px}
 /* why: a kid peeks over every card */
 .why-grid{margin-top:70px;row-gap:84px}
 .feat{position:relative}

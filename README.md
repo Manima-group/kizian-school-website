@@ -21,6 +21,7 @@ Then open http://localhost:8000. The finished website is written to `dist/`.
 | Parent reviews | `data/reviews.json` |
 | Admissions questions | `data/faq.json` |
 | What Kiddo says on each page | `data/kiddo.json` |
+| The play school, nursery and LKG/UKG pages | `data/program_pages.json` |
 | Page titles, headings and descriptions for Google | `data/pages.json` |
 | Other text and layout | `templates/` |
 | Colours and styles | `static/css/` |

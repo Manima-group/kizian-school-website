@@ -19,17 +19,18 @@
 <meta name="twitter:card" content="summary_large_image">
 {% endif %}<script>(function(){var n=navigator,c=n.connection||{},l=matchMedia("(prefers-reduced-motion: reduce)").matches||c.saveData||/2g|3g/.test(c.effectiveType||"")||(n.deviceMemory&&n.deviceMemory<=2)||(n.hardwareConcurrency&&n.hardwareConcurrency<=2);if(l)document.documentElement.classList.add("lite")})()</script>
 <noscript><style>.reveal,.pg-rv{opacity:1!important;transform:none!important}</style></noscript>
-<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces.woff2?v={{ version }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2?v={{ version }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v={{ version }}">
 <link rel="stylesheet" href="assets/css/pages.css?v={{ version }}">
 {% if page.url == 'index.html' %}<script type="application/ld+json">{{ schema|tojson }}</script>
+{% elif crumbs %}<script type="application/ld+json">{{ crumbs|tojson }}</script>
 {% endif %}</head>
 <body>
 {% include 'partials/_header.html' %}
 <main id="main">
 {% if page.heading %}<div class="page-head"><div class="wrap">
- {% if not page.hidden %}<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">{{ page.label }}</span></nav>{% endif %}
+ {% if not page.hidden %}<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span>{% if parent %}<a href="{{ parent.url }}">{{ parent.label }}</a><span aria-hidden="true">›</span>{% endif %}<span aria-current="page">{{ page.label }}</span></nav>{% endif %}
  <h1>{{ page.heading }}</h1>
  <p>{{ page.intro }}</p>
 </div><svg class="ph-hills" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58C200 14 380 26 600 48S1010 70 1200 30V90H0Z" fill="#9fbf6a"/><path d="M0 74C240 44 460 60 700 72S1060 74 1200 58V90H0Z" fill="#86a95a"/></svg></div>

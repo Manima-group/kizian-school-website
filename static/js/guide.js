@@ -3,7 +3,8 @@
 const root=document.documentElement,lite=root.classList.contains('lite');
 // what Kiddo says on this page comes from data/kiddo.json, written into the page by build.py
 const data=JSON.parse(document.getElementById('kiddo-data').textContent),wide=matchMedia('(min-width:921px)').matches;
-const pose=n=>'assets/img/kiddo/'+n+'.webp';
+const version=new URL(document.currentScript.src).search; // a new address when a picture changes, because browsers keep pictures for a year
+const pose=n=>'assets/img/kiddo/'+n+'.webp'+version;
 const ITEMS=data.filter(it=>!(it.phone_only&&wide)).map(it=>({q:it.at,ring:it.ring,s:it.title,p:[it.pose],m:it.move,c:it.say+(wide&&it.say_wide?' '+it.say_wide:''),cam:it.camera,map:it.map,love:it.hearts})).map(it=>({...it,el:document.querySelector(it.q),ringEl:it.ring?document.querySelector(it.ring):null})).filter(it=>it.el);
 const g=document.getElementById('guide');if(!g||!ITEMS.length)return;
 const fig=g.querySelector('.g-fig'),img=document.getElementById('gImg'),sec=document.getElementById('gSec'),cap=document.getElementById('gCap');

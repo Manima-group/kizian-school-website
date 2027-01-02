@@ -17,6 +17,7 @@
   <p>{{ p.text }}</p>
   <ul>{% for f in p.focus %}<li>{{ f }}</li>{% endfor %}</ul>
   <a class="btn btn-navy" href="contact.html?program={{ p.id }}">Enquire for {{ p.name }} {{ icon.arrow }}</a>
+  {% for w in program_pages if p.id in w.programs %}<p class="pd-more"><a href="{{ w.url }}">More about {{ 'LKG and UKG' if w.programs|length > 1 else p.name }} in Malkajgiri</a></p>{% endfor %}
  </div>
 </article>
 {% endfor %}</div></section>

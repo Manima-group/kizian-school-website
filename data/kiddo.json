@@ -113,7 +113,7 @@
    "title": "Visit us",
    "pose": "shy",
    "move": "nod",
-   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM."
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open {hours}."
   },
   {
    "at": ".map",
@@ -121,7 +121,7 @@
    "title": "Find us",
    "pose": "grin",
    "move": "pop",
-   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite SBI Bank, Sanjay Nagar, Malkajgiri.",
+   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite {landmark}, Sanjay Nagar, Malkajgiri.",
    "map": true
   },
   {
@@ -316,7 +316,7 @@
    "title": "Visit us",
    "pose": "shy",
    "move": "nod",
-   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM.",
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open {hours}.",
    "ring": ".form"
   }
  ],
@@ -333,7 +333,7 @@
    "title": "Visit us",
    "pose": "shy",
    "move": "nod",
-   "say": "Call {phone1} or {phone2}, or fill this form. We're open Monday to Saturday, 9 AM to 6 PM.",
+   "say": "Call {phone1} or {phone2}, or fill this form. We're open {hours}.",
    "ring": ".form"
   },
   {
@@ -342,8 +342,140 @@
    "title": "Find us",
    "pose": "grin",
    "move": "pop",
-   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite SBI Bank, Sanjay Nagar, Malkajgiri.",
+   "say": "Let me find Kidzian on the map… 🔍 Found it! Opposite {landmark}, Sanjay Nagar, Malkajgiri.",
    "map": true
+  }
+ ],
+ "play-school-in-malkajgiri": [
+  {
+   "at": ".page-head",
+   "title": "Welcome",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hi, I'm Kiddo! Play School is for our littlest friends, 2 to 3 years old."
+  },
+  {
+   "at": ".lp-learn",
+   "title": "What we learn",
+   "pose": "idea",
+   "move": "pop",
+   "say": "Slides, blocks and new friends. That's how little ones learn!"
+  },
+  {
+   "at": ".lp-photos",
+   "title": "Photos",
+   "pose": "grin",
+   "move": "lean",
+   "say": "These are real moments from Kidzian. There are many more in the Gallery!"
+  },
+  {
+   "at": ".lp-more",
+   "title": "Good to know",
+   "pose": "gentle",
+   "move": "nod",
+   "say": "The first day can feel big. Here is how to make it easier."
+  },
+  {
+   "at": ".faq",
+   "title": "Questions",
+   "pose": "think",
+   "move": "slide",
+   "say": "Parents often ask these. Tap one to see the answer."
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "nursery-in-malkajgiri": [
+  {
+   "at": ".page-head",
+   "title": "Welcome",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hello! Nursery is for children from 3 to 4 years old."
+  },
+  {
+   "at": ".lp-learn",
+   "title": "What we learn",
+   "pose": "idea",
+   "move": "pop",
+   "say": "Art, music and stories are my favourite part of Nursery!"
+  },
+  {
+   "at": ".lp-photos",
+   "title": "Photos",
+   "pose": "grin",
+   "move": "lean",
+   "say": "These are real moments from Kidzian. There are many more in the Gallery!"
+  },
+  {
+   "at": ".lp-more",
+   "title": "Good to know",
+   "pose": "gentle",
+   "move": "nod",
+   "say": "Not sure about the right class? The class finder can help!"
+  },
+  {
+   "at": ".faq",
+   "title": "Questions",
+   "pose": "think",
+   "move": "slide",
+   "say": "Parents often ask these. Tap one to see the answer."
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
+  }
+ ],
+ "lkg-ukg-in-malkajgiri": [
+  {
+   "at": ".page-head",
+   "title": "Welcome",
+   "pose": "wave",
+   "move": "bounce",
+   "say": "Hi there! LKG is for 4 to 5 years, and UKG is for 5 to 6."
+  },
+  {
+   "at": ".lp-learn",
+   "title": "What we learn",
+   "pose": "idea",
+   "move": "pop",
+   "say": "First words, first numbers, then ready for big school!"
+  },
+  {
+   "at": ".lp-photos",
+   "title": "Photos",
+   "pose": "grin",
+   "move": "lean",
+   "say": "These are real moments from Kidzian. There are many more in the Gallery!"
+  },
+  {
+   "at": ".lp-more",
+   "title": "Good to know",
+   "pose": "gentle",
+   "move": "nod",
+   "say": "After UKG, you can stay with us for Grade 1 and Grade 2."
+  },
+  {
+   "at": ".faq",
+   "title": "Questions",
+   "pose": "think",
+   "move": "slide",
+   "say": "Parents often ask these. Tap one to see the answer."
+  },
+  {
+   "at": ".cta",
+   "title": "See you soon",
+   "pose": "content",
+   "move": "spin",
+   "say": "I can't wait to meet you at Kidzian! 👋"
   }
  ]
 }
